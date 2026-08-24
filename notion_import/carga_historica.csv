@@ -1,0 +1,827 @@
+fecha,sesion,jugador,jugador_id,rpe,duracion,tipo,tipo_orig
+2026-06-13,S01,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.8,117,Pista,Técnico-táctica
+2026-06-13,S01,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5.3,117,Pista,Técnico-táctica
+2026-06-13,S01,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.6,117,Pista,Técnico-táctica
+2026-06-13,S01,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,117,Pista,Técnico-táctica
+2026-06-13,S01,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.7,117,Pista,Técnico-táctica
+2026-06-13,S01,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.2,117,Pista,Técnico-táctica
+2026-06-13,S01,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.6,117,Pista,Técnico-táctica
+2026-06-13,S01,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.9,117,Pista,Técnico-táctica
+2026-06-13,S01,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.4,117,Pista,Técnico-táctica
+2026-06-13,S01,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.7,117,Pista,Técnico-táctica
+2026-06-13,S01,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.3,117,Pista,Técnico-táctica
+2026-06-13,S01,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.8,117,Pista,Técnico-táctica
+2026-06-13,S01,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,117,Pista,Técnico-táctica
+2026-06-13,S01,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,5.4,117,Pista,Técnico-táctica
+2026-06-13,S01,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.7,117,Pista,Técnico-táctica
+2026-06-13,S01,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.6,117,Pista,Técnico-táctica
+2026-06-15,S02,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.1,160,Pista,Técnico-táctica
+2026-06-15,S02,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.6,160,Pista,Técnico-táctica
+2026-06-15,S02,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.9,160,Pista,Técnico-táctica
+2026-06-15,S02,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.8,160,Pista,Técnico-táctica
+2026-06-15,S02,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4,160,Pista,Técnico-táctica
+2026-06-15,S02,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,160,Pista,Técnico-táctica
+2026-06-15,S02,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.9,160,Pista,Técnico-táctica
+2026-06-15,S02,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.2,160,Pista,Técnico-táctica
+2026-06-15,S02,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.7,160,Pista,Técnico-táctica
+2026-06-15,S02,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4,160,Pista,Técnico-táctica
+2026-06-15,S02,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.6,160,Pista,Técnico-táctica
+2026-06-15,S02,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.1,160,Pista,Técnico-táctica
+2026-06-15,S02,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.8,160,Pista,Técnico-táctica
+2026-06-15,S02,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.7,160,Pista,Técnico-táctica
+2026-06-15,S02,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4,160,Pista,Técnico-táctica
+2026-06-15,S02,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.9,160,Pista,Técnico-táctica
+2026-06-16,S03,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.3,165,Pista,Técnico-táctica
+2026-06-16,S03,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.8,165,Pista,Técnico-táctica
+2026-06-16,S03,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.1,165,Pista,Técnico-táctica
+2026-06-16,S03,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,4,165,Pista,Técnico-táctica
+2026-06-16,S03,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.2,165,Pista,Técnico-táctica
+2026-06-16,S03,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.7,165,Pista,Técnico-táctica
+2026-06-16,S03,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.1,165,Pista,Técnico-táctica
+2026-06-16,S03,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.4,165,Pista,Técnico-táctica
+2026-06-16,S03,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.9,165,Pista,Técnico-táctica
+2026-06-16,S03,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.2,165,Pista,Técnico-táctica
+2026-06-16,S03,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.8,165,Pista,Técnico-táctica
+2026-06-16,S03,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.3,165,Pista,Técnico-táctica
+2026-06-16,S03,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4,165,Pista,Técnico-táctica
+2026-06-16,S03,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.9,165,Pista,Técnico-táctica
+2026-06-16,S03,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.2,165,Pista,Técnico-táctica
+2026-06-16,S03,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.1,165,Pista,Técnico-táctica
+2026-06-17,S04,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.8,135,Pista,Técnico-táctica
+2026-06-17,S04,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.3,135,Pista,Técnico-táctica
+2026-06-17,S04,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.6,135,Pista,Técnico-táctica
+2026-06-17,S04,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,135,Pista,Técnico-táctica
+2026-06-17,S04,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.7,135,Pista,Técnico-táctica
+2026-06-17,S04,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.2,135,Pista,Técnico-táctica
+2026-06-17,S04,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.6,135,Pista,Técnico-táctica
+2026-06-17,S04,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.9,135,Pista,Técnico-táctica
+2026-06-17,S04,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.4,135,Pista,Técnico-táctica
+2026-06-17,S04,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.7,135,Pista,Técnico-táctica
+2026-06-17,S04,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.3,135,Pista,Técnico-táctica
+2026-06-17,S04,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.8,135,Pista,Técnico-táctica
+2026-06-17,S04,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,135,Pista,Técnico-táctica
+2026-06-17,S04,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.4,135,Pista,Técnico-táctica
+2026-06-17,S04,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.7,135,Pista,Técnico-táctica
+2026-06-17,S04,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.6,135,Pista,Técnico-táctica
+2026-06-18,S05,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.2,165,Pista,Técnico-táctica
+2026-06-18,S05,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.7,165,Pista,Técnico-táctica
+2026-06-18,S05,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4,165,Pista,Técnico-táctica
+2026-06-18,S05,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.1,165,Pista,Técnico-táctica
+2026-06-18,S05,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.6,165,Pista,Técnico-táctica
+2026-06-18,S05,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4,165,Pista,Técnico-táctica
+2026-06-18,S05,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.3,165,Pista,Técnico-táctica
+2026-06-18,S05,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.8,165,Pista,Técnico-táctica
+2026-06-18,S05,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.1,165,Pista,Técnico-táctica
+2026-06-18,S05,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.2,165,Pista,Técnico-táctica
+2026-06-18,S05,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.8,165,Pista,Técnico-táctica
+2026-06-18,S05,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.1,165,Pista,Técnico-táctica
+2026-06-18,S05,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4,165,Pista,Técnico-táctica
+2026-06-19,S06,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.2,165,Pista,Técnico-táctica
+2026-06-19,S06,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.7,165,Pista,Técnico-táctica
+2026-06-19,S06,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4,165,Pista,Técnico-táctica
+2026-06-19,S06,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.1,165,Pista,Técnico-táctica
+2026-06-19,S06,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.6,165,Pista,Técnico-táctica
+2026-06-19,S06,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4,165,Pista,Técnico-táctica
+2026-06-19,S06,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.3,165,Pista,Técnico-táctica
+2026-06-19,S06,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.8,165,Pista,Técnico-táctica
+2026-06-19,S06,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.1,165,Pista,Técnico-táctica
+2026-06-19,S06,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.2,165,Pista,Técnico-táctica
+2026-06-19,S06,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.8,165,Pista,Técnico-táctica
+2026-06-19,S06,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4,165,Pista,Técnico-táctica
+2026-06-20,S07,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.3,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.8,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.1,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.2,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4.7,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.1,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.4,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.9,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.2,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.3,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,4.9,90,Partido,Scrimmage/Competición
+2026-06-20,S07,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.1,90,Partido,Scrimmage/Competición
+2026-06-22,S08,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.4,165,Pista,Técnico-táctica
+2026-06-22,S08,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.9,165,Pista,Técnico-táctica
+2026-06-22,S08,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.2,165,Pista,Técnico-táctica
+2026-06-22,S08,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.3,165,Pista,Técnico-táctica
+2026-06-22,S08,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.8,165,Pista,Técnico-táctica
+2026-06-22,S08,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.2,165,Pista,Técnico-táctica
+2026-06-22,S08,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.5,165,Pista,Técnico-táctica
+2026-06-22,S08,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4,165,Pista,Técnico-táctica
+2026-06-22,S08,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.3,165,Pista,Técnico-táctica
+2026-06-22,S08,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.4,165,Pista,Técnico-táctica
+2026-06-22,S08,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,4,165,Pista,Técnico-táctica
+2026-06-22,S08,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.2,165,Pista,Técnico-táctica
+2026-06-29,S13,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.5,140,Pista,Técnico-táctica
+2026-06-29,S13,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4,140,Pista,Técnico-táctica
+2026-06-29,S13,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.3,140,Pista,Técnico-táctica
+2026-06-29,S13,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,4.2,140,Pista,Técnico-táctica
+2026-06-29,S13,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.4,140,Pista,Técnico-táctica
+2026-06-29,S13,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.9,140,Pista,Técnico-táctica
+2026-06-29,S13,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.3,140,Pista,Técnico-táctica
+2026-06-29,S13,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.6,140,Pista,Técnico-táctica
+2026-06-29,S13,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.1,140,Pista,Técnico-táctica
+2026-06-29,S13,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.4,140,Pista,Técnico-táctica
+2026-06-29,S13,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4,140,Pista,Técnico-táctica
+2026-06-29,S13,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.5,140,Pista,Técnico-táctica
+2026-06-29,S13,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4.2,140,Pista,Técnico-táctica
+2026-06-29,S13,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,4.1,140,Pista,Técnico-táctica
+2026-06-29,S13,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.4,140,Pista,Técnico-táctica
+2026-06-29,S13,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.3,140,Pista,Técnico-táctica
+2026-06-30,S14,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.8,150,Pista,Técnico-táctica
+2026-06-30,S14,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.3,150,Pista,Técnico-táctica
+2026-06-30,S14,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.6,150,Pista,Técnico-táctica
+2026-06-30,S14,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,4.5,150,Pista,Técnico-táctica
+2026-06-30,S14,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.7,150,Pista,Técnico-táctica
+2026-06-30,S14,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4.2,150,Pista,Técnico-táctica
+2026-06-30,S14,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.6,150,Pista,Técnico-táctica
+2026-06-30,S14,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.9,150,Pista,Técnico-táctica
+2026-06-30,S14,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.4,150,Pista,Técnico-táctica
+2026-06-30,S14,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.7,150,Pista,Técnico-táctica
+2026-06-30,S14,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4.3,150,Pista,Técnico-táctica
+2026-06-30,S14,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.8,150,Pista,Técnico-táctica
+2026-06-30,S14,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4.5,150,Pista,Técnico-táctica
+2026-06-30,S14,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,4.4,150,Pista,Técnico-táctica
+2026-06-30,S14,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.7,150,Pista,Técnico-táctica
+2026-06-30,S14,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.6,150,Pista,Técnico-táctica
+2026-07-01,S15,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.3,95,Pista,Física
+2026-07-01,S15,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.8,95,Pista,Física
+2026-07-01,S15,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.1,95,Pista,Física
+2026-07-01,S15,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,4,95,Pista,Física
+2026-07-01,S15,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.2,95,Pista,Física
+2026-07-01,S15,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.7,95,Pista,Física
+2026-07-01,S15,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.1,95,Pista,Física
+2026-07-01,S15,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.4,95,Pista,Física
+2026-07-01,S15,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.9,95,Pista,Física
+2026-07-01,S15,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.2,95,Pista,Física
+2026-07-01,S15,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.8,95,Pista,Física
+2026-07-01,S15,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.3,95,Pista,Física
+2026-07-01,S15,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4,95,Pista,Física
+2026-07-01,S15,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.9,95,Pista,Física
+2026-07-01,S15,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.2,95,Pista,Física
+2026-07-01,S15,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.1,95,Pista,Física
+2026-07-02,S16,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.6,165,Pista,Técnico-táctica
+2026-07-02,S16,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.1,165,Pista,Técnico-táctica
+2026-07-02,S16,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.4,165,Pista,Técnico-táctica
+2026-07-02,S16,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.5,165,Pista,Técnico-táctica
+2026-07-02,S16,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4,165,Pista,Técnico-táctica
+2026-07-02,S16,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.4,165,Pista,Técnico-táctica
+2026-07-02,S16,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.7,165,Pista,Técnico-táctica
+2026-07-02,S16,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.2,165,Pista,Técnico-táctica
+2026-07-02,S16,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.5,165,Pista,Técnico-táctica
+2026-07-02,S16,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4.1,165,Pista,Técnico-táctica
+2026-07-02,S16,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.6,165,Pista,Técnico-táctica
+2026-07-02,S16,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,4.2,165,Pista,Técnico-táctica
+2026-07-02,S16,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.5,165,Pista,Técnico-táctica
+2026-07-02,S16,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.4,165,Pista,Técnico-táctica
+2026-07-03,S17,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.3,165,Pista,Técnico-táctica
+2026-07-03,S17,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.8,165,Pista,Técnico-táctica
+2026-07-03,S17,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.1,165,Pista,Técnico-táctica
+2026-07-03,S17,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.2,165,Pista,Técnico-táctica
+2026-07-03,S17,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.7,165,Pista,Técnico-táctica
+2026-07-03,S17,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.1,165,Pista,Técnico-táctica
+2026-07-03,S17,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.4,165,Pista,Técnico-táctica
+2026-07-03,S17,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.9,165,Pista,Técnico-táctica
+2026-07-03,S17,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.2,165,Pista,Técnico-táctica
+2026-07-03,S17,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.3,165,Pista,Técnico-táctica
+2026-07-03,S17,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.9,165,Pista,Técnico-táctica
+2026-07-03,S17,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.2,165,Pista,Técnico-táctica
+2026-07-03,S17,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.1,165,Pista,Técnico-táctica
+2026-07-04,S18,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.8,130,Pista,Técnico-táctica
+2026-07-04,S18,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.3,130,Pista,Técnico-táctica
+2026-07-04,S18,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.6,130,Pista,Técnico-táctica
+2026-07-04,S18,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,130,Pista,Técnico-táctica
+2026-07-04,S18,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.7,130,Pista,Técnico-táctica
+2026-07-04,S18,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.2,130,Pista,Técnico-táctica
+2026-07-04,S18,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.6,130,Pista,Técnico-táctica
+2026-07-04,S18,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.9,130,Pista,Técnico-táctica
+2026-07-04,S18,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.4,130,Pista,Técnico-táctica
+2026-07-04,S18,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.7,130,Pista,Técnico-táctica
+2026-07-04,S18,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.8,130,Pista,Técnico-táctica
+2026-07-04,S18,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,130,Pista,Técnico-táctica
+2026-07-04,S18,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.4,130,Pista,Técnico-táctica
+2026-07-04,S18,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.7,130,Pista,Técnico-táctica
+2026-07-04,S18,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.6,130,Pista,Técnico-táctica
+2026-06-15,S19,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,2.6,60,Individual,Tiro/Individual
+2026-06-15,S19,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,2.4,60,Individual,Tiro/Individual
+2026-06-15,S19,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,2.5,60,Individual,Tiro/Individual
+2026-06-15,S19,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,2.5,60,Individual,Tiro/Individual
+2026-06-15,S19,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,2.6,60,Individual,Tiro/Individual
+2026-06-16,S20,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,2.5,60,Individual,Tiro/Individual
+2026-06-16,S20,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,2.6,60,Individual,Tiro/Individual
+2026-06-16,S20,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,2.6,60,Individual,Tiro/Individual
+2026-06-16,S20,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,2.4,60,Individual,Tiro/Individual
+2026-06-17,S21,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,2.4,60,Individual,Tiro/Individual
+2026-06-17,S21,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,2.6,60,Individual,Tiro/Individual
+2026-06-17,S21,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,2.6,60,Individual,Tiro/Individual
+2026-06-17,S21,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,2.5,60,Individual,Tiro/Individual
+2026-06-17,S21,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,2.5,60,Individual,Tiro/Individual
+2026-06-17,S21,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,2.5,60,Individual,Tiro/Individual
+2026-06-17,S21,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,2.5,60,Individual,Tiro/Individual
+2026-06-18,S22,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,2.6,60,Individual,Tiro/Individual
+2026-06-18,S22,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,2.4,60,Individual,Tiro/Individual
+2026-06-18,S22,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,2.5,60,Individual,Tiro/Individual
+2026-06-18,S22,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,2.5,60,Individual,Tiro/Individual
+2026-06-18,S22,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,2.6,60,Individual,Tiro/Individual
+2026-06-19,S23,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,2.5,60,Individual,Tiro/Individual
+2026-06-19,S23,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,2.6,60,Individual,Tiro/Individual
+2026-06-19,S23,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,2.6,60,Individual,Tiro/Individual
+2026-06-19,S23,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,2.4,60,Individual,Tiro/Individual
+2026-06-20,S24,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,2.4,60,Individual,Tiro/Individual
+2026-06-20,S24,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,2.6,60,Individual,Tiro/Individual
+2026-06-20,S24,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,2.6,60,Individual,Tiro/Individual
+2026-06-20,S24,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,2.5,60,Individual,Tiro/Individual
+2026-06-20,S24,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,2.5,60,Individual,Tiro/Individual
+2026-06-20,S24,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,2.5,60,Individual,Tiro/Individual
+2026-06-20,S24,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,2.5,60,Individual,Tiro/Individual
+2026-06-22,S25,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,2.6,60,Individual,Tiro/Individual
+2026-06-22,S25,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,2.4,60,Individual,Tiro/Individual
+2026-06-22,S25,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,2.5,60,Individual,Tiro/Individual
+2026-06-22,S25,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,2.5,60,Individual,Tiro/Individual
+2026-06-22,S25,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,2.6,60,Individual,Tiro/Individual
+2026-06-23,S26,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,7.8,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,7.3,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,7.6,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,7.9,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,7.6,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,7.7,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,7.7,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,7.2,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,7.8,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,7.4,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,7.4,65,Partido,Scrimmage/Competición
+2026-06-23,S26,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,7.6,65,Partido,Scrimmage/Competición
+2026-06-24,S27,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,2.5,60,Individual,Tiro/Individual
+2026-06-24,S27,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,2.6,60,Individual,Tiro/Individual
+2026-06-24,S27,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,2.6,60,Individual,Tiro/Individual
+2026-06-24,S27,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,2.4,60,Individual,Tiro/Individual
+2026-06-25,S28,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,2.4,60,Individual,Tiro/Individual
+2026-06-25,S28,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,2.6,60,Individual,Tiro/Individual
+2026-06-25,S28,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,2.6,60,Individual,Tiro/Individual
+2026-06-25,S28,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,2.5,60,Individual,Tiro/Individual
+2026-06-25,S28,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,2.5,60,Individual,Tiro/Individual
+2026-06-25,S28,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,2.5,60,Individual,Tiro/Individual
+2026-06-25,S28,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,2.5,60,Individual,Tiro/Individual
+2026-06-26,S29,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,7.8,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,7.3,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,7.6,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,7.9,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,7.6,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,7.7,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,7.7,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,7.2,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,7.8,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,7.4,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,7.4,65,Partido,Scrimmage/Competición
+2026-06-26,S29,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,7.6,65,Partido,Scrimmage/Competición
+2026-06-29,S30,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,2.4,60,Individual,Tiro/Individual
+2026-06-29,S30,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,2.6,60,Individual,Tiro/Individual
+2026-06-29,S30,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,2.6,60,Individual,Tiro/Individual
+2026-06-29,S30,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,2.5,60,Individual,Tiro/Individual
+2026-06-29,S30,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,2.5,60,Individual,Tiro/Individual
+2026-06-29,S30,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,2.5,60,Individual,Tiro/Individual
+2026-06-29,S30,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,2.5,60,Individual,Tiro/Individual
+2026-06-30,S31,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,7.8,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,7.3,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,7.6,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,7.5,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,7.7,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,7.2,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,7.6,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,7.9,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,7.4,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,7.7,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,7.3,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,7.8,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,7.5,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,7.4,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,7.7,65,Partido,Scrimmage/Competición
+2026-06-30,S31,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,7.6,65,Partido,Scrimmage/Competición
+2026-07-02,S32,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,2.5,60,Individual,Tiro/Individual
+2026-07-02,S32,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,2.6,60,Individual,Tiro/Individual
+2026-07-02,S32,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,2.6,60,Individual,Tiro/Individual
+2026-07-02,S32,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,2.4,60,Individual,Tiro/Individual
+2026-07-02,S33,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,2.6,60,Individual,Tiro/Individual
+2026-07-02,S33,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,2.4,60,Individual,Tiro/Individual
+2026-07-02,S33,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,2.5,60,Individual,Tiro/Individual
+2026-07-02,S33,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,2.5,60,Individual,Tiro/Individual
+2026-07-02,S33,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,2.6,60,Individual,Tiro/Individual
+2026-07-03,S34,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,7.8,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,7.3,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,7.6,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,7.7,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,7.2,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,7.6,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,7.9,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,7.4,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,7.7,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,7.8,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,7.4,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,7.7,65,Partido,Scrimmage/Competición
+2026-07-03,S34,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,7.6,65,Partido,Scrimmage/Competición
+2026-07-07,S35,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,2.3,57,Individual,Tiro/Individual
+2026-07-07,S35,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,2.1,57,Individual,Tiro/Individual
+2026-07-07,S35,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,2.2,57,Individual,Tiro/Individual
+2026-07-07,S35,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,2.3,57,Individual,Tiro/Individual
+2026-07-07,S35,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,2.2,57,Individual,Tiro/Individual
+2026-07-07,S35,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,2.3,57,Individual,Tiro/Individual
+2026-07-07,S35,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,2.3,57,Individual,Tiro/Individual
+2026-07-07,S35,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,2.1,57,Individual,Tiro/Individual
+2026-07-07,S35,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,2.1,57,Individual,Tiro/Individual
+2026-07-07,S35,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,2.3,57,Individual,Tiro/Individual
+2026-07-07,S35,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,2.3,57,Individual,Tiro/Individual
+2026-07-07,S35,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,2.2,57,Individual,Tiro/Individual
+2026-07-07,S35,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,2.2,57,Individual,Tiro/Individual
+2026-07-07,S36,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,8.5,27.8,Partido,Partido/Competición
+2026-07-07,S36,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,8.5,25.4,Partido,Partido/Competición
+2026-07-07,S36,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,8.5,23.5,Partido,Partido/Competición
+2026-07-07,S36,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,8.5,22.8,Partido,Partido/Competición
+2026-07-07,S36,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,8.5,18.9,Partido,Partido/Competición
+2026-07-07,S36,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,8.5,16.9,Partido,Partido/Competición
+2026-07-07,S36,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,8.5,15,Partido,Partido/Competición
+2026-07-07,S36,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,8.5,14.3,Partido,Partido/Competición
+2026-07-07,S36,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,8.5,12.1,Partido,Partido/Competición
+2026-07-07,S36,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,8.5,11.7,Partido,Partido/Competición
+2026-07-07,S36,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,8.5,7.1,Partido,Partido/Competición
+2026-07-07,S36,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,8.5,4.4,Partido,Partido/Competición
+2026-07-08,S37,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,8.5,30.8,Partido,Partido/Competición
+2026-07-08,S37,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,8.5,27.7,Partido,Partido/Competición
+2026-07-08,S37,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,8.5,26.3,Partido,Partido/Competición
+2026-07-08,S37,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,8.5,25.2,Partido,Partido/Competición
+2026-07-08,S37,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,8.5,21.8,Partido,Partido/Competición
+2026-07-08,S37,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,8.5,16.5,Partido,Partido/Competición
+2026-07-08,S37,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,8.5,15.4,Partido,Partido/Competición
+2026-07-08,S37,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,8.5,10.6,Partido,Partido/Competición
+2026-07-08,S37,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,8.5,9.2,Partido,Partido/Competición
+2026-07-08,S37,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,8.5,8.5,Partido,Partido/Competición
+2026-07-08,S37,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,8.5,6.7,Partido,Partido/Competición
+2026-07-08,S37,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,8.5,1.4,Partido,Partido/Competición
+2026-07-10,S38,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.8,120,Pista,Técnico-táctica
+2026-07-10,S38,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.3,120,Pista,Técnico-táctica
+2026-07-10,S38,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.6,120,Pista,Técnico-táctica
+2026-07-10,S38,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.7,120,Pista,Técnico-táctica
+2026-07-10,S38,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.2,120,Pista,Técnico-táctica
+2026-07-10,S38,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.9,120,Pista,Técnico-táctica
+2026-07-10,S38,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.4,120,Pista,Técnico-táctica
+2026-07-10,S38,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.7,120,Pista,Técnico-táctica
+2026-07-10,S38,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.3,120,Pista,Técnico-táctica
+2026-07-10,S38,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.8,120,Pista,Técnico-táctica
+2026-07-10,S38,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,120,Pista,Técnico-táctica
+2026-07-10,S38,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,3.4,120,Pista,Técnico-táctica
+2026-07-10,S38,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.7,120,Pista,Técnico-táctica
+2026-07-10,S38,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.6,120,Pista,Técnico-táctica
+2026-07-10,S39,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.6,110,Pista,Técnico-táctica
+2026-07-10,S39,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.1,110,Pista,Técnico-táctica
+2026-07-10,S39,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.4,110,Pista,Técnico-táctica
+2026-07-10,S39,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.5,110,Pista,Técnico-táctica
+2026-07-10,S39,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4,110,Pista,Técnico-táctica
+2026-07-10,S39,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.7,110,Pista,Técnico-táctica
+2026-07-10,S39,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.2,110,Pista,Técnico-táctica
+2026-07-10,S39,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.5,110,Pista,Técnico-táctica
+2026-07-10,S39,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4.1,110,Pista,Técnico-táctica
+2026-07-10,S39,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.6,110,Pista,Técnico-táctica
+2026-07-10,S39,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4.3,110,Pista,Técnico-táctica
+2026-07-10,S39,Yu,3bec8d3d-6b11-81b0-8426-d64c30f69663,4.2,110,Pista,Técnico-táctica
+2026-07-10,S39,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.5,110,Pista,Técnico-táctica
+2026-07-10,S39,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.4,110,Pista,Técnico-táctica
+2026-07-11,S40,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.8,155,Pista,Técnico-táctica
+2026-07-11,S40,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.3,155,Pista,Técnico-táctica
+2026-07-11,S40,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.6,155,Pista,Técnico-táctica
+2026-07-11,S40,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,4.5,155,Pista,Técnico-táctica
+2026-07-11,S40,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.7,155,Pista,Técnico-táctica
+2026-07-11,S40,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4.2,155,Pista,Técnico-táctica
+2026-07-11,S40,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.4,155,Pista,Técnico-táctica
+2026-07-11,S40,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.7,155,Pista,Técnico-táctica
+2026-07-11,S40,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4.3,155,Pista,Técnico-táctica
+2026-07-11,S40,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.8,155,Pista,Técnico-táctica
+2026-07-11,S40,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4.5,155,Pista,Técnico-táctica
+2026-07-11,S40,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.7,155,Pista,Técnico-táctica
+2026-07-11,S40,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.6,155,Pista,Técnico-táctica
+2026-07-06,S41,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3,145,Pista,Físico/Técnica
+2026-07-06,S41,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3,145,Pista,Físico/Técnica
+2026-07-14,S42,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.5,105,Pista,Físico/Test
+2026-07-14,S42,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.5,105,Pista,Físico/Test
+2026-07-14,S43,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5,92,Pista,Técnico-táctica
+2026-07-14,S43,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5,92,Pista,Técnico-táctica
+2026-07-15,S44,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.8,124,Pista,Técnico-táctica
+2026-07-15,S44,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.8,124,Pista,Técnico-táctica
+2026-07-15,S45,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,91,Pista,Técnico-táctica
+2026-07-15,S45,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,91,Pista,Técnico-táctica
+2026-07-16,S46,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S46,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.5,95,Pista,Físico/Recuperación
+2026-07-16,S47,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5,91,Pista,Técnico-táctica
+2026-07-16,S47,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5,91,Pista,Técnico-táctica
+2026-07-17,S48,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-17,S48,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,132,Gimnasio,Técnico-táctica + Fuerza
+2026-07-18,S49,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S49,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,100,Pista,Físico/Recuperación
+2026-07-18,S50,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,6.5,78,Pista,Competición reducida
+2026-07-18,S50,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,6.5,78,Pista,Competición reducida
+2026-07-20,S51,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S51,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.3,130,Gimnasio,Técnica + Fuerza
+2026-07-20,S52,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,95,Pista,Técnico-táctica
+2026-07-20,S52,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,95,Pista,Técnico-táctica
+2026-07-21,S53,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S53,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,4.6,100,Gimnasio,Físico/Test + Fuerza
+2026-07-21,S54,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,94,Pista,Técnico-táctica
+2026-07-21,S54,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.5,94,Pista,Técnico-táctica
+2026-07-22,S55,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S55,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-22,S56,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,6.5,75,Pista,Competición reducida
+2026-07-22,S56,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,6.5,75,Pista,Competición reducida
+2026-07-23,S57,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,2.5,60,Individual,Tiro/Individual
+2026-07-23,S57,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,2.5,60,Individual,Tiro/Individual
+2026-07-24,S58,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S58,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.4,140,Gimnasio,Físico + Fuerza
+2026-07-24,S59,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,95,Pista,Técnico-táctica
+2026-07-24,S59,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,95,Pista,Técnico-táctica
+2026-07-25,S60,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S60,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,100,Gimnasio,Físico/Recuperación + Fuerza
+2026-07-25,S61,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,7,70,Pista,Competición reducida
+2026-07-25,S61,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,7,70,Pista,Competición reducida
+2026-07-25,S61,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,7,70,Pista,Competición reducida
+2026-07-25,S61,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,7,70,Pista,Competición reducida
+2026-07-25,S61,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,7,70,Pista,Competición reducida
+2026-07-25,S61,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,7,70,Pista,Competición reducida
+2026-07-25,S61,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,7,70,Pista,Competición reducida
+2026-07-25,S61,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,7,70,Pista,Competición reducida
+2026-07-25,S61,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,7,70,Pista,Competición reducida
+2026-07-25,S61,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,7,70,Pista,Competición reducida
+2026-07-25,S61,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,7,70,Pista,Competición reducida
+2026-07-25,S61,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,7,70,Pista,Competición reducida
+2026-07-25,S61,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,7,70,Pista,Competición reducida
+2026-07-27,S62,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S62,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.3,110,Gimnasio,Técnica + Fuerza
+2026-07-27,S63,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,92,Pista,Técnico-táctica
+2026-07-27,S63,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,92,Pista,Técnico-táctica
+2026-07-28,S64,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S64,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5,100,Gimnasio,Físico/Fuerza
+2026-07-28,S65,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,94,Pista,Técnico-táctica
+2026-07-28,S65,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5.5,94,Pista,Técnico-táctica
+2026-07-29,S66,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S66,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,3.5,100,Gimnasio,Físico/Fuerza
+2026-07-29,S67,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5.5,100,Pista,Competición reducida
+2026-07-29,S67,Chicken,3bec8d3d-6b11-81c0-b605-f27c0aaeb592,5.5,100,Pista,Competición reducida
+2026-07-30,S68,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,80,Pista,Tecnico-tactica
+2026-07-30,S68,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,80,Pista,Tecnico-tactica
+2026-07-31,S69,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S69,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-07-31,S70,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,6,95,Pista,Fisico/Tecnico-tactica
+2026-07-31,S70,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,6,95,Pista,Fisico/Tecnico-tactica
+2026-08-01,S71,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S71,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,3.5,100,Gimnasio,Tecnica + Fuerza
+2026-08-01,S72,Wang Lanqin,3bcc8d3d-6b11-8141-96db-f4baaef061f9,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Yang Shouqi,3bec8d3d-6b11-81a2-a227-f1de8223b522,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Jian Gyuxing,3bec8d3d-6b11-8179-ac59-ef08c462ceef,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Li Huyi,3bec8d3d-6b11-81f1-9005-f160a1003695,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Whang Ze,3bec8d3d-6b11-81a9-9977-d114b03909d6,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Fu Hao,3bec8d3d-6b11-81d2-b5bb-f6e9aaaf8e23,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Dai Yanlong,3bec8d3d-6b11-81c5-b894-eeea95f21226,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Yu Zechen,3bcc8d3d-6b11-8109-b9a5-c56a9d1514de,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Zhang Chenzhifeng,3bac8d3d-6b11-8190-9fbb-df01f8095320,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Sun Fuheng,3bec8d3d-6b11-81ba-a570-c19d040a382e,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Liu Xingyan,3bec8d3d-6b11-81f8-9426-cc69e848c837,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Xing Weihao,3bcc8d3d-6b11-81b7-8a1c-f8a40ba73054,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Zhao Sen,3bec8d3d-6b11-814b-aa5b-cf624cff0b8d,5,75,Pista,Tecnico-tactica
+2026-08-01,S72,Huang,3bec8d3d-6b11-8199-9e2d-e2e61afc2a64,5,75,Pista,Tecnico-tactica
