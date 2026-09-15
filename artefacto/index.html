@@ -1,0 +1,599 @@
+<title>Consola de Cargas Liaoning</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilos.css">
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="id-block">
+      <div class="crest"><span></span><p class="eyebrow">Liaoning Leopards · Temporada 2026-27</p></div>
+      <h1>Cargas de pretemporada</h1>
+      <div class="meta">
+        <div><b>13 jun – 1 ago 2026</b> · ventana analizada</div>
+        <div><b>16</b> jugadores</div>
+        <div><b>68</b> sesiones</div>
+        <div><b>826</b> exposiciones</div>
+      </div>
+    </div>
+    <div class="id-block" style="min-width:auto">
+      <p class="eyebrow">Método</p>
+      <p style="font-size:.84rem;color:var(--ink-2);max-width:34ch">
+        sRPE-TL sobre escala CR-10. Monotonía y strain de Foster, ACWR acoplado
+        y desacoplado (EWMA), exposición en horas-atleta.
+      </p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" style="padding-block:20px 0">
+  <div class="alert" role="status">
+    <svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="10" cy="10" r="8.6" stroke="var(--crit)" stroke-width="1.7"/>
+      <path d="M10 5.6v5.2" stroke="var(--crit)" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="10" cy="14.1" r="1.05" fill="var(--crit)"/>
+    </svg>
+    <div>
+      <h3>El registro se detiene el 1 de agosto</h3>
+      <p>
+        No hay ningún dato de carga entre el 2 de agosto y hoy: <b>45 días sin registro</b>.
+        Verificado contra la base viva de Notion (832 filas, última fecha 2026-08-01).
+        Todo lo que sigue describe la pretemporada, no la temporada en curso; cualquier ACWR
+        calculado hoy partiría de una ventana crónica vacía.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" style="padding-block:20px 0">
+  <div class="tiles">
+    <div class="tile"><span class="k">Exposición total</span>
+      <span class="v">1.414,7</span><span class="u">horas-atleta</span></div>
+    <div class="tile"><span class="k">Carga total</span>
+      <span class="v">373.404</span><span class="u">UA (sRPE × min)</span></div>
+    <div class="tile"><span class="k">Carga semanal</span>
+      <span class="v">2.917</span><span class="u">UA por jugador</span></div>
+    <div class="tile"><span class="k">Disponibilidad</span>
+      <span class="v">75,9 %</span><span class="u">media de plantilla</span></div>
+    <div class="tile"><span class="k">Densidad</span>
+      <span class="v">1,70</span><span class="u">sesiones por día</span></div>
+    <div class="tile"><span class="k">Strain máximo</span>
+      <span class="v" style="color:var(--crit-ink)">14.365</span>
+      <span class="u">semana del 27 jul</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ============ 1. Dinámica semanal ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§6 · Dinámica temporal</p>
+      <h2>La última semana acumula tensión, no volumen</h2>
+      <p class="lead">
+        Entre el 13 de julio y el 1 de agosto la carga sube de forma contenida
+        (+21 %, luego +7 %), pero la monotonía se duplica y el strain se triplica.
+        El riesgo del bloque final no viene de entrenar más: viene de entrenar
+        siempre lo mismo, 6 de cada 7 días.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div>
+        <h3 style="margin-bottom:8px">Carga semanal media por jugador</h3>
+        <div class="chart" id="c-carga"></div>
+        <p class="legend" style="margin-top:6px">
+          <span class="it"><span class="sw" style="background:var(--s1)"></span>Carga (UA)</span>
+          <span class="it"><span class="sw" style="background:var(--s1);opacity:.45"></span>Semana incompleta</span>
+          <span style="color:var(--ink-3)">Media entre los 16 jugadores; los ausentes cuentan como 0.</span>
+        </p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:8px">Monotonía semanal <span style="font-weight:400;color:var(--ink-3);font-size:.86rem">— en su propia escala, nunca como segundo eje</span></h3>
+        <div class="chart" id="c-mono"></div>
+        <p class="legend" style="margin-top:6px">
+          <span class="it"><span class="ln" style="background:var(--s2)"></span>Monotonía (media diaria ÷ SD diaria)</span>
+          <span class="it"><span class="sw" style="background:var(--crit)"></span>Por encima del umbral de alerta</span>
+        </p>
+      </div>
+      <div class="tscroll">
+        <table>
+          <caption>Vista tabla · carga, monotonía y strain se calculan por jugador y se promedian entre jugadores</caption>
+          <thead><tr>
+            <th scope="col">Semana</th><th scope="col">Carga UA</th><th scope="col">Δ %</th>
+            <th scope="col">Días activos</th><th scope="col">Monotonía</th>
+            <th scope="col">Strain</th><th scope="col">Activos</th><th scope="col">CV jugadores</th>
+          </tr></thead>
+          <tbody id="t-semanas"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. ACWR ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§6.3 · Relación agudo:crónico</p>
+      <h2>A nivel de equipo la progresión fue razonable</h2>
+      <p class="lead">
+        Calculado sobre la carga diaria media por jugador presente, así la serie no depende
+        de cuántos jugadores estuvieran disponibles cada día. El acoplado marca 4 de 23 días
+        sobre 1,30; el EWMA no lo supera nunca. Los problemas están en el nivel individual,
+        no aquí.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="chart" id="c-acwr"></div>
+      <p class="legend">
+        <span class="it"><span class="ln" style="background:var(--s1)"></span>ACWR acoplado (7 d ÷ 28 d/4)</span>
+        <span class="it"><span class="ln" style="background:var(--s2);background-image:none"></span>ACWR EWMA (desacoplado)</span>
+        <span class="it"><span class="sw" style="background:var(--s1);opacity:.25"></span>Banda 0,80 – 1,30</span>
+      </p>
+      <p style="font-size:.84rem;color:var(--ink-2);max-width:82ch">
+        <b>Cautela deliberada.</b> Se reporta porque es el lenguaje común del sector, pero la
+        ventana sólo permite 23 días con valor válido (el ACWR necesita 28 días de historial)
+        y su validez causal está cuestionada. Úsese como descriptor de progresión, no como
+        umbral de decisión clínica.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 3. Composición ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§4 · Volumen y exposición</p>
+      <h2>Dos tercios en pista, sin apenas competición real</h2>
+      <p class="lead">
+        La exposición es el denominador de cualquier estudio epidemiológico futuro: sin ella
+        no hay tasas por 1.000 horas. Ratio entreno:competición de 16,2 : 1, pero sólo
+        <b>2 de los 7 «partidos» son partidos reales</b> (7 y 8 de julio, con minutos
+        individualizados de 1,4 a 30,8 min); los otros 5 son scrimmages con duración fija
+        para todo el grupo.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="ctrl">
+        <div class="seg" role="group" aria-label="Unidad del reparto">
+          <button type="button" id="mx-ua" aria-pressed="true">Por carga (UA)</button>
+          <button type="button" id="mx-h" aria-pressed="false">Por exposición (horas)</button>
+        </div>
+      </div>
+      <div class="chart" id="c-mix"></div>
+      <div class="two">
+        <div class="tscroll">
+          <table>
+            <caption>Exposición y carga por tipo de sesión</caption>
+            <thead><tr>
+              <th scope="col">Tipo</th><th scope="col">Exposiciones</th>
+              <th scope="col">Horas-atleta</th><th scope="col">% horas</th>
+              <th scope="col">Carga UA</th><th scope="col">% carga</th><th scope="col">UA/sesión</th>
+            </tr></thead>
+            <tbody id="t-tipos"></tbody>
+          </table>
+        </div>
+        <div class="tscroll">
+          <table style="min-width:400px">
+            <caption>Zonas de intensidad sobre RPE CR-10</caption>
+            <thead><tr>
+              <th scope="col">Zona</th><th scope="col">Exposiciones</th>
+              <th scope="col">% exp.</th><th scope="col">Carga UA</th><th scope="col">% carga</th>
+            </tr></thead>
+            <tbody id="t-zonas"></tbody>
+          </table>
+        </div>
+      </div>
+      <p style="font-size:.84rem;color:var(--ink-2);max-width:82ch">
+        <b>Distribución concentrada en el centro.</b> El 78 % del trabajo vive en la zona
+        moderada y genera el 87 % de la carga. Falta polarización por los dos extremos: poco
+        trabajo verdaderamente regenerativo (5,1 % de la carga) y poco de alta intensidad
+        (7,9 %). Todo el trabajo alto procede de competición o scrimmage — ninguna sesión de
+        entrenamiento programado sostiene RPE ≥ 7.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 4. Perfil individual ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§7 · Perfil individual</p>
+      <h2>Quien vuelve de ausencia entra al microciclo completo</h2>
+      <p class="lead">
+        El patrón es consistente y mecánico: el jugador con baja disponibilidad acumula una
+        ventana crónica pobre y, al reincorporarse al microciclo del grupo, su ratio se
+        dispara. Cinco jugadores superan un ACWR de 2,0 — todos ellos con disponibilidad
+        por debajo del 76 %. El grupo de alta disponibilidad nunca pasa de 1,64.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="ctrl">
+        <div class="seg" role="group" aria-label="Métrica del perfil individual">
+          <button type="button" data-m="uasem" aria-pressed="true">Carga semanal</button>
+          <button type="button" data-m="disp" aria-pressed="false">Disponibilidad</button>
+          <button type="button" data-m="acwrmax" aria-pressed="false">Pico de ACWR</button>
+          <button type="button" data-m="uakg" aria-pressed="false">Carga por kg</button>
+          <button type="button" data-m="mono" aria-pressed="false">Monotonía</button>
+        </div>
+      </div>
+      <div class="chart" id="c-perfil"></div>
+      <p class="legend">
+        <span class="it"><span class="sw" style="background:var(--s1)"></span>Guard</span>
+        <span class="it"><span class="sw" style="background:var(--s2)"></span>Wing</span>
+        <span class="it"><span class="sw" style="background:var(--s3)"></span>Big</span>
+        <span class="it"><span class="sw" style="background:var(--crit)"></span>Sobre el umbral</span>
+      </p>
+      <div class="tscroll">
+        <table>
+          <caption>Vista tabla · pulsa una cabecera para ordenar. La franja roja marca ACWR máximo &gt; 2,0; la ámbar, disponibilidad &lt; 70 %</caption>
+          <thead><tr>
+            <th scope="col" class="sortable" data-k="n">Jugador</th>
+            <th scope="col" class="sortable" data-k="exp">Exp.</th>
+            <th scope="col" class="sortable" data-k="disp">Disp. %</th>
+            <th scope="col" class="sortable" data-k="h">Horas</th>
+            <th scope="col" class="sortable" data-k="ua">UA total</th>
+            <th scope="col" class="sortable" data-k="uasem">UA/sem</th>
+            <th scope="col" class="sortable" data-k="uakg">UA/kg</th>
+            <th scope="col" class="sortable" data-k="rpe">RPE</th>
+            <th scope="col" class="sortable" data-k="mono">Mono.</th>
+            <th scope="col" class="sortable" data-k="acwr">ACWR med</th>
+            <th scope="col" class="sortable" data-k="acwrmax">ACWR máx</th>
+            <th scope="col" class="sortable" data-k="part">Part.</th>
+          </tr></thead>
+          <tbody id="t-jug"></tbody>
+        </table>
+      </div>
+      <div class="findings">
+        <div class="finding">
+          <span class="chip crit"><i></i>Urgente</span>
+          <h3>«Yu» desaparece del registro el 10 de julio</h3>
+          <p>
+            27 exposiciones, 39,7 % de disponibilidad, y tres semanas sin un solo dato mientras
+            el equipo entrenaba. Su ACWR cae a 0,44 con el 100 % de los días por debajo de 0,80:
+            perfil de desentrenamiento. Sin el campo <code>Motivo ausencia</code> cumplimentado
+            es imposible saber si está lesionado, cedido o fuera de plantilla.
+          </p>
+        </div>
+        <div class="finding">
+          <span class="chip ser"><i></i>Patrón</span>
+          <h3>Cinco reincorporaciones sin rampa propia</h3>
+          <p>
+            Fu Hao (2,02), Whang Ze (2,04) y Yang Shouqi (2,20) pasan 3 de cada 4 días por
+            encima de 1,30. Liu Xingyan (2,17) y Jian Gyuxing (2,14) alternan semanas por
+            debajo de 0,80 con picos sobre 2,0 — intermitencia extrema.
+          </p>
+          <p class="fix"><b>Implicación</b>Quien vuelve de una ausencia necesita una progresión
+            individual, no el microciclo completo del grupo desde el primer día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. Puesto ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§8 · Perfil por puesto</p>
+      <h2>Los bigs reciben menos carga relativa y están menos disponibles</h2>
+      <p class="lead">
+        Normalizada por masa corporal, la carga de los bigs es un <b>29 % inferior</b> a la de
+        los guards, y su disponibilidad es la más baja de los tres grupos. Las dos lecturas
+        posibles son opuestas — se les protege deliberadamente, o están infra-estimulados — y
+        los datos actuales no permiten distinguirlas. Resolverlo exige exactamente lo que
+        falta: el registro de ausencias con motivo y fecha.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="tscroll">
+        <table style="min-width:560px">
+          <caption>Puesto según el campo <code>Grupo</code>; masa corporal y CMJ, de la batería del 13 de julio</caption>
+          <thead><tr>
+            <th scope="col">Puesto</th><th scope="col">n</th><th scope="col">Peso medio</th>
+            <th scope="col">CMJ</th><th scope="col">UA/sem</th><th scope="col">UA/kg/sem</th>
+            <th scope="col">Disp. %</th><th scope="col">Monotonía</th>
+          </tr></thead>
+          <tbody id="t-puestos"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. Calidad del dato ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§2 · Trazabilidad y calidad</p>
+      <h2>Qué hay que arreglar antes de usar esto como línea base</h2>
+      <p class="lead">
+        Incidencias verificadas contra la base viva de Notion. Cualquier estudio plurianual
+        que arranque de aquí arrastrará estos errores, así que conviene resolverlos primero.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="findings">
+        <div class="finding">
+          <span class="chip crit"><i></i>Integridad</span>
+          <h3>Seis filas duplicadas de Zhang Chenzhifeng</h3>
+          <p>
+            Notion tiene 65 registros suyos frente a 59 del resto de la cohorte alta. Los
+            duplicados llevan títulos inconsistentes para la misma sesión
+            (<code>S67 (Competición reducida)</code> junto a <code>S67 (técnico-táctica)</code>),
+            y uno asigna <code>Tipo = Pista</code> a S69, que fue de gimnasio.
+            Sobrestima su carga acumulada en torno al 10 % y contamina su monotonía y su ACWR.
+          </p>
+          <p class="fix"><b>Nota</b>Las métricas de esta consola se calculan sobre el conjunto
+            deduplicado de 826 filas; en Notion las seis siguen presentes.</p>
+        </div>
+        <div class="finding">
+          <span class="chip crit"><i></i>Integridad</span>
+          <h3>Un atleta con dos fichas de jugador</h3>
+          <p>
+            <code>Chicken</code> tiene los 44 registros de carga y ninguna medición;
+            <code>Hao</code> tiene la medición del 13 de julio y ningún registro de carga.
+            Es la misma persona: la ficha se renombró y los registros se re-apuntaron a una
+            nueva. Hoy ningún rollup cruza su carga con sus test.
+          </p>
+        </div>
+        <div class="finding">
+          <span class="chip ser"><i></i>Método</span>
+          <h3>Desde el 6 de julio el RPE es colectivo, no individual</h3>
+          <p>
+            El 50 % de las sesiones (54,7 % de los registros) tienen un RPE idéntico para todos
+            los jugadores. El CV medio del RPE dentro de una sesión es del <b>2,0 %</b>:
+            prácticamente nulo. Eso convierte el sRPE de la segunda mitad en una estimación
+            del staff, no en una percepción del atleta, y limita seriamente lo que puede
+            concluirse a nivel individual.
+          </p>
+          <p class="fix"><b>Corrección</b>Recoger el RPE por jugador 15–30 min después de la
+            sesión restaura la validez de todas las métricas individuales.</p>
+        </div>
+        <div class="finding">
+          <span class="chip ser"><i></i>Cobertura</span>
+          <h3><code>Motivo ausencia</code> está vacío en las 832 filas</h3>
+          <p>
+            Es el campo que habilita la epidemiología y está al 0 %. Sin él las ausencias son
+            indistinguibles: no se puede separar descanso planificado de baja por lesión, ni
+            reconstruir retrospectivamente qué pasó con «Yu» desde el 10 de julio.
+          </p>
+          <p class="fix"><b>Coste</b>Cero. Es el cambio de mayor retorno de toda la lista.</p>
+        </div>
+        <div class="finding">
+          <span class="chip warn"><i></i>Cobertura</span>
+          <h3>Faltan los códigos de sesión S09 a S12</h3>
+          <p>
+            No existen en el registro, dejando un hueco entre el 20 y el 22 de junio. O hubo
+            sesiones sin registrar, o la numeración se reinició sin dejar rastro.
+          </p>
+        </div>
+        <div class="finding">
+          <span class="chip warn"><i></i>Cobertura</span>
+          <h3>Una sola batería de test, sin retest</h3>
+          <p>
+            16 mediciones, todas del 13 de julio. Sin un segundo momento no hay respuesta a la
+            carga, así que el CMJ no puede usarse como marcador de fatiga neuromuscular.
+            <code>Pct graso</code>, <code>SJ</code>, los saltos unipodales y el <code>Beep</code>
+            existen como columnas pero están vacíos, de modo que la fórmula
+            <code>Asimetria pct</code> no puede calcularse.
+          </p>
+        </div>
+        <div class="finding">
+          <span class="chip mute"><i></i>Metadatos</span>
+          <h3>Plantilla, dorsal y altura sin cumplimentar</h3>
+          <p>
+            Vacíos en 16 de las 20 fichas. Impide estratificar por rol y normalizar por
+            antropometría. Cuatro fichas (<code>Marquees Chriss</code>,
+            <code>Kyler Edwards</code>, <code>Sharife Cooper</code>, <code>Hao</code>) no tienen
+            ningún registro de carga: su serie arranca de cero.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. Roadmap ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§9 · Qué falta para los estudios planteados</p>
+      <h2>La exposición ya está resuelta; falta la variable de resultado</h2>
+      <p class="lead">
+        Estas 1.414,7 horas-atleta son exactamente el denominador que la epidemiología
+        necesita, desglosable por tipo de sesión, jugador, semana y puesto. Lo que no existe
+        en ninguna base es el numerador: ni lesiones, ni resultados. Los pasos están ordenados
+        por retorno sobre coste, no por dificultad.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="road">
+        <div class="step"><div class="b">
+          <h3>Cumplimentar <code>Motivo ausencia</code>, retroactivamente y desde hoy</h3>
+          <p>Convierte las 826 exposiciones en una serie de disponibilidad interpretable. Desbloquea el caso «Yu».</p>
+        </div><span class="chip good c"><i></i>Coste bajo</span></div>
+        <div class="step"><div class="b">
+          <h3>Eliminar los seis duplicados de Zhang Chenzhifeng</h3>
+          <p>Devuelve integridad a la serie antes de que se convierta en línea base.</p>
+        </div><span class="chip good c"><i></i>Coste mínimo</span></div>
+        <div class="step"><div class="b">
+          <h3>Fusionar las fichas <code>Chicken</code> y <code>Hao</code></h3>
+          <p>Permite cruzar carga con test para ese atleta.</p>
+        </div><span class="chip good c"><i></i>Coste mínimo</span></div>
+        <div class="step"><div class="b">
+          <h3>Volver al RPE individual por jugador</h3>
+          <p>Restaura la validez de todas las métricas individuales de esta consola.</p>
+        </div><span class="chip good c"><i></i>Coste bajo</span></div>
+        <div class="step"><div class="b">
+          <h3>Crear la base <code>Lesiones</code></h3>
+          <p>Una fila por episodio: jugador, inicio, alta, días de baja, mecanismo (contacto / sin contacto / sobreuso / recidiva), momento (entreno / partido), localización, tejido, diagnóstico, recidiva y relación a la sesión. Desbloquea incidencia por 1.000 h, burden, severidad, prevalencia, recurrencia y la carga de los 7/28 días previos a cada episodio.</p>
+        </div><span class="chip warn c"><i></i>Coste medio</span></div>
+        <div class="step"><div class="b">
+          <h3>Reanudar el registro diario</h3>
+          <p>Parado desde el 2 de agosto. Sin continuidad no hay ventana crónica.</p>
+        </div><span class="chip good c"><i></i>Coste bajo</span></div>
+        <div class="step"><div class="b">
+          <h3>Wellness diario y CMJ semanal</h3>
+          <p>Sueño, DOMS, fatiga, estrés y ánimo (1–5) más un CMJ semanal dan el ratio carga:recuperación y validan el sRPE contra un marcador objetivo.</p>
+        </div><span class="chip warn c"><i></i>Coste medio</span></div>
+        <div class="step"><div class="b">
+          <h3>Bases <code>Partidos</code> y <code>Estadísticas</code></h3>
+          <p>Rival, localía, resultado y competición, más una fila por jugador y partido con minutos y valoración. Habilita carga previa vs rendimiento, densidad competitiva y minutos acumulados vs caída de rendimiento.</p>
+        </div><span class="chip warn c"><i></i>Coste medio</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8. Definiciones ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">§3 · Parámetros</p>
+      <h2>Cómo se calcula cada cosa</h2>
+    </div>
+    <div class="sec-body">
+      <dl class="defs">
+        <div class="def"><dt>sRPE-TL</dt><dd><code>RPE (CR-10) × duración (min)</code>. Carga de la sesión en unidades arbitrarias.</dd></div>
+        <div class="def"><dt>Monotonía</dt><dd>Media diaria ÷ SD diaria sobre los 7 días naturales, con los descansos contados como 0. Alerta a partir de 2,0.</dd></div>
+        <div class="def"><dt>Strain</dt><dd><code>carga semanal × monotonía</code>. Integra volumen y uniformidad en una sola cifra.</dd></div>
+        <div class="def"><dt>ACWR acoplado</dt><dd><code>Σ 7 d ÷ (Σ 28 d ÷ 4)</code>. Referencia 0,80 – 1,30.</dd></div>
+        <div class="def"><dt>ACWR desacoplado</dt><dd>EWMA con <code>λ = 2/(n+1)</code>, agudo n=7 y crónico n=28. Menos sesgado por ventanas solapadas.</dd></div>
+        <div class="def"><dt>Exposición</dt><dd>Horas-atleta y exposiciones atleta-sesión. Es el denominador de la incidencia de lesiones.</dd></div>
+        <div class="def"><dt>Disponibilidad</dt><dd>Exposiciones registradas ÷ posibles. Asume que toda no-participación es una ausencia real; no distingue rotación de baja.</dd></div>
+        <div class="def"><dt>Carga relativa</dt><dd><code>UA ÷ masa corporal</code>. Normaliza entre puestos con antropometrías dispares.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <b>Limitaciones.</b> Ocho semanas (dos de ellas parciales) y 23 días de ACWR válido son
+      una descripción de línea base, no un estudio. El sRPE colectivo invalida parcialmente el
+      análisis individual de la segunda mitad. Sin variable de resultado no hay asociación
+      posible entre carga y lesión o rendimiento: todo lo señalado en el perfil individual es
+      identificación de patrón, no de riesgo. Sin carga externa (GPS, acelerometría, conteo de
+      saltos) la carga mecánica queda fuera. La antropometría es de un solo momento, aplicada
+      a las siete semanas.
+    </p>
+    <p>
+      Fuente: base Notion <i>Carga diaria</i> (proyecto Liaoning · Rendimiento), enriquecida con
+      <i>Jugadores</i> y <i>Mediciones</i>. Métricas reproducibles con
+      <code>analisis/analizar_cargas.py</code>. Emitido el 15 de septiembre de 2026.
+    </p>
+  </footer>
+</main>
+
+<script src="datos.js"></script>
+<script src="graficos.js"></script>
+<script>
+(function(){
+  "use strict";
+  const D = window.CARGA, V = window.VIZ, f = V.fmt;
+  /* Las claves de datos llevan "<" y ">" (p. ej. "Moderada (3<RPE<7)"),
+     asi que se escapan antes de inyectarlas como HTML. */
+  const esc = s => String(s).replace(/[&<>"]/g, c =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  /* --- Gráficos que se dibujan una vez --- */
+  V.cargaSemanal(document.getElementById("c-carga"));
+  V.monotonia(document.getElementById("c-mono"));
+  V.acwr(document.getElementById("c-acwr"));
+
+  /* --- Reparto por tipo, con conmutador UA / horas --- */
+  const mix = document.getElementById("c-mix");
+  const bUA = document.getElementById("mx-ua"), bH = document.getElementById("mx-h");
+  function setMix(modo){
+    bUA.setAttribute("aria-pressed", String(modo === "ua"));
+    bH.setAttribute("aria-pressed", String(modo === "horas"));
+    V.composicion(mix, modo);
+  }
+  bUA.addEventListener("click", () => setMix("ua"));
+  bH.addEventListener("click", () => setMix("horas"));
+  setMix("ua");
+
+  /* --- Perfil individual, con conmutador de métrica --- */
+  const perfil = document.getElementById("c-perfil");
+  const btns = document.querySelectorAll("[data-m]");
+  function setMetrica(m){
+    btns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.m === m)));
+    V.perfil(perfil, m);
+  }
+  btns.forEach(b => b.addEventListener("click", () => setMetrica(b.dataset.m)));
+  setMetrica("uasem");
+
+  /* --- Tabla: semanas --- */
+  document.getElementById("t-semanas").innerHTML = D.semanas.map(s => `
+    <tr>
+      <th scope="row">${s.et}${s.parcial ? ' <span class="chip mute"><i></i>parcial</span>' : ""}</th>
+      <td class="n">${f(s.carga)}</td>
+      <td class="n">${s.delta == null ? "—" : (s.delta > 0 ? "+" : "") + s.delta + " %"}</td>
+      <td class="n">${f(s.dias, 1)}</td>
+      <td class="n"${s.mono >= 2 ? ' style="color:var(--crit-ink);font-weight:700"' : ""}>${f(s.mono, 2)}</td>
+      <td class="n"${s.strain > 10000 ? ' style="color:var(--crit-ink);font-weight:700"' : ""}>${f(s.strain)}</td>
+      <td class="n">${s.activos} / 16</td>
+      <td class="n">${f(s.cv, 1)} %</td>
+    </tr>`).join("");
+
+  /* --- Tabla: tipos --- */
+  const T = ["Pista", "Gimnasio", "Partido", "Individual"];
+  const SW = { Pista: "var(--s1)", Gimnasio: "var(--s2)", Partido: "var(--s3)", Individual: "var(--s4)" };
+  document.getElementById("t-tipos").innerHTML = T.map(t => {
+    const p = D.exposicion.por_tipo[t];
+    return `<tr>
+      <th scope="row"><span class="pos" style="background:${SW[t]}"></span>${t}</th>
+      <td class="n">${f(p.exposiciones)}</td><td class="n">${f(p.horas, 1)}</td>
+      <td class="n">${f(p.pct_horas, 1)} %</td><td class="n">${f(p.ua)}</td>
+      <td class="n">${f(p.pct_ua, 1)} %</td><td class="n">${f(p.ua / p.exposiciones)}</td>
+    </tr>`;
+  }).join("") + `<tr style="font-weight:700">
+      <th scope="row">Total</th><td class="n">826</td>
+      <td class="n">${f(D.exposicion.total_horas_atleta, 1)}</td><td class="n">100 %</td>
+      <td class="n">${f(D.exposicion.total_ua)}</td><td class="n">100 %</td><td class="n">452</td></tr>`;
+
+  /* --- Tabla: zonas --- */
+  document.getElementById("t-zonas").innerHTML = Object.entries(D.zonas).map(([k, z]) => `
+    <tr><th scope="row">${esc(k)}</th><td class="n">${f(z.n)}</td>
+      <td class="n">${f(z.pct_n, 1)} %</td><td class="n">${f(z.ua)}</td>
+      <td class="n">${f(z.pct_ua, 1)} %</td></tr>`).join("");
+
+  /* --- Tabla: jugadores, ordenable --- */
+  const tb = document.getElementById("t-jug");
+  let orden = { k: "ua", dir: -1 };
+  function pintaJug(){
+    const J = D.jugadores.slice().sort((a, b) => orden.k === "n"
+      ? orden.dir * a.n.localeCompare(b.n, "es")
+      : orden.dir * (a[orden.k] - b[orden.k]));
+    tb.innerHTML = J.map(p => {
+      const cls = p.acwrmax > 2 ? "flag" : p.disp < 70 ? "flag-w" : "";
+      return `<tr class="${cls}">
+        <th scope="row"><span class="pos" style="background:${
+          p.g === "Guard" ? "var(--s1)" : p.g === "Wing" ? "var(--s2)" : "var(--s3)"}"></span>${p.n}</th>
+        <td class="n">${p.exp}</td>
+        <td class="n"${p.disp < 70 ? ' style="color:var(--warn-ink);font-weight:700"' : ""}>${f(p.disp, 1)}</td>
+        <td class="n">${f(p.h, 1)}</td><td class="n">${f(p.ua)}</td>
+        <td class="n">${f(p.uasem)}</td><td class="n">${f(p.uakg, 1)}</td>
+        <td class="n">${f(p.rpe, 2)}</td><td class="n">${f(p.mono, 2)}</td>
+        <td class="n">${f(p.acwr, 2)}</td>
+        <td class="n"${p.acwrmax > 2 ? ' style="color:var(--crit-ink);font-weight:700"' : ""}>${f(p.acwrmax, 2)}</td>
+        <td class="n">${p.part}</td></tr>`;
+    }).join("");
+    document.querySelectorAll("th.sortable").forEach(th => {
+      if (th.dataset.k === orden.k) th.setAttribute("aria-sort", orden.dir === 1 ? "ascending" : "descending");
+      else th.removeAttribute("aria-sort");
+    });
+  }
+  document.querySelectorAll("th.sortable").forEach(th => {
+    th.addEventListener("click", () => {
+      const k = th.dataset.k;
+      orden = { k, dir: orden.k === k ? -orden.dir : (k === "n" ? 1 : -1) };
+      pintaJug();
+    });
+  });
+  pintaJug();
+
+  /* --- Tabla: puestos --- */
+  const G = ["Guard", "Wing", "Big"];
+  const media = (a, fn) => a.reduce((s, x) => s + fn(x), 0) / a.length;
+  document.getElementById("t-puestos").innerHTML = G.map(g => {
+    const v = D.jugadores.filter(p => p.g === g);
+    const uakg = media(v, p => p.uakg);
+    return `<tr>
+      <th scope="row"><span class="pos" style="background:${
+        g === "Guard" ? "var(--s1)" : g === "Wing" ? "var(--s2)" : "var(--s3)"}"></span>${g}</th>
+      <td class="n">${v.length}</td><td class="n">${f(media(v, p => p.peso), 1)} kg</td>
+      <td class="n">${f(media(v, p => p.cmj), 1)} cm</td>
+      <td class="n">${f(media(v, p => p.uasem))}</td>
+      <td class="n"${g === "Big" ? ' style="color:var(--warn-ink);font-weight:700"' : ""}>${f(uakg, 1)}</td>
+      <td class="n"${g === "Big" ? ' style="color:var(--warn-ink);font-weight:700"' : ""}>${f(media(v, p => p.disp), 1)}</td>
+      <td class="n">${f(media(v, p => p.mono), 2)}</td></tr>`;
+  }).join("");
+})();
+</script>

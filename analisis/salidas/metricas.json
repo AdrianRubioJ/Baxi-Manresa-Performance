@@ -1,0 +1,1367 @@
+{
+  "periodo": {
+    "inicio": "2026-06-13",
+    "fin": "2026-08-01",
+    "dias_calendario": 50,
+    "dias_con_registro": 40,
+    "registros": 826,
+    "jugadores": 16,
+    "sesiones": 68
+  },
+  "exposicion": {
+    "total_exposiciones_atleta": 826,
+    "total_horas_atleta": 1414.6666666666677,
+    "total_ua": 373404.40000000014,
+    "horas_entreno": 1332.5833333333344,
+    "horas_partido": 82.08333333333333,
+    "por_tipo": {
+      "Gimnasio": {
+        "exposiciones": 152,
+        "horas": 278.9333333333332,
+        "ua": 64820.0,
+        "pct_ua": 17.3591955531322,
+        "pct_horas": 19.71724787935907
+      },
+      "Individual": {
+        "exposiciones": 91,
+        "horas": 90.35000000000004,
+        "ua": 13419.300000000003,
+        "pct_ua": 3.59377125711427,
+        "pct_horas": 6.386663524976435
+      },
+      "Partido": {
+        "exposiciones": 89,
+        "horas": 82.08333333333333,
+        "ua": 35000.5,
+        "pct_ua": 9.373349644514095,
+        "pct_horas": 5.802309142318562
+      },
+      "Pista": {
+        "exposiciones": 494,
+        "horas": 963.3000000000011,
+        "ua": 260164.60000000015,
+        "pct_ua": 69.67368354523944,
+        "pct_horas": 68.09377945334593
+      }
+    }
+  },
+  "zonas": {
+    "Baja (RPE<=3)": {
+      "n": 104,
+      "ua": 19074.300000000003,
+      "pct_n": 12.590799031476998,
+      "pct_ua": 5.1082151147656525
+    },
+    "Moderada (3<RPE<7)": {
+      "n": 645,
+      "ua": 324819.60000000015,
+      "pct_n": 78.08716707021792,
+      "pct_ua": 86.98869108130489
+    },
+    "Alta (RPE>=7)": {
+      "n": 77,
+      "ua": 29510.500000000004,
+      "pct_n": 9.322033898305085,
+      "pct_ua": 7.9030938039294645
+    }
+  },
+  "serie_equipo": [
+    {
+      "fecha": "2026-06-13",
+      "ua": 650.8,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-14",
+      "ua": 0.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-15",
+      "ua": 665.2,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-16",
+      "ua": 708.2,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-17",
+      "ua": 546.9,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-18",
+      "ua": 665.7,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-19",
+      "ua": 707.8,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-20",
+      "ua": 436.4,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-21",
+      "ua": 0.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-22",
+      "ua": 695.3,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-23",
+      "ua": 492.9,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-24",
+      "ua": 151.5,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-25",
+      "ua": 150.9,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-26",
+      "ua": 492.9,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-27",
+      "ua": 0.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-28",
+      "ua": 0.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-29",
+      "ua": 662.8,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-06-30",
+      "ua": 1175.9,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-01",
+      "ua": 385.9,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-02",
+      "ua": 764.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-03",
+      "ua": 1168.7,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-04",
+      "ua": 465.4,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-05",
+      "ua": 0.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-06",
+      "ua": 435.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-07",
+      "ua": 209.2,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-08",
+      "ua": 141.7,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-09",
+      "ua": 0.0,
+      "acwr": null,
+      "acwr_ewma": null
+    },
+    {
+      "fecha": "2026-07-10",
+      "ua": 907.8,
+      "acwr": 0.68,
+      "acwr_ewma": 0.9
+    },
+    {
+      "fecha": "2026-07-11",
+      "ua": 704.7,
+      "acwr": 0.75,
+      "acwr_ewma": 1.01
+    },
+    {
+      "fecha": "2026-07-12",
+      "ua": 0.0,
+      "acwr": 0.75,
+      "acwr_ewma": 0.82
+    },
+    {
+      "fecha": "2026-07-13",
+      "ua": 0.0,
+      "acwr": 0.65,
+      "acwr_ewma": 0.66
+    },
+    {
+      "fecha": "2026-07-14",
+      "ua": 932.5,
+      "acwr": 0.87,
+      "acwr_ewma": 0.97
+    },
+    {
+      "fecha": "2026-07-15",
+      "ua": 971.7,
+      "acwr": 1.11,
+      "acwr_ewma": 1.17
+    },
+    {
+      "fecha": "2026-07-16",
+      "ua": 752.5,
+      "acwr": 1.33,
+      "acwr_ewma": 1.21
+    },
+    {
+      "fecha": "2026-07-17",
+      "ua": 726.0,
+      "acwr": 1.27,
+      "acwr_ewma": 1.23
+    },
+    {
+      "fecha": "2026-07-18",
+      "ua": 857.0,
+      "acwr": 1.28,
+      "acwr_ewma": 1.28
+    },
+    {
+      "fecha": "2026-07-19",
+      "ua": 0.0,
+      "acwr": 1.28,
+      "acwr_ewma": 1.03
+    },
+    {
+      "fecha": "2026-07-20",
+      "ua": 914.2,
+      "acwr": 1.53,
+      "acwr_ewma": 1.16
+    },
+    {
+      "fecha": "2026-07-21",
+      "ua": 977.0,
+      "acwr": 1.49,
+      "acwr_ewma": 1.25
+    },
+    {
+      "fecha": "2026-07-22",
+      "ua": 837.5,
+      "acwr": 1.38,
+      "acwr_ewma": 1.27
+    },
+    {
+      "fecha": "2026-07-23",
+      "ua": 150.0,
+      "acwr": 1.22,
+      "acwr_ewma": 1.07
+    },
+    {
+      "fecha": "2026-07-24",
+      "ua": 998.5,
+      "acwr": 1.25,
+      "acwr_ewma": 1.19
+    },
+    {
+      "fecha": "2026-07-25",
+      "ua": 840.0,
+      "acwr": 1.18,
+      "acwr_ewma": 1.21
+    },
+    {
+      "fecha": "2026-07-26",
+      "ua": 0.0,
+      "acwr": 1.18,
+      "acwr_ewma": 0.98
+    },
+    {
+      "fecha": "2026-07-27",
+      "ua": 869.0,
+      "acwr": 1.15,
+      "acwr_ewma": 1.08
+    },
+    {
+      "fecha": "2026-07-28",
+      "ua": 1017.0,
+      "acwr": 1.18,
+      "acwr_ewma": 1.18
+    },
+    {
+      "fecha": "2026-07-29",
+      "ua": 900.0,
+      "acwr": 1.15,
+      "acwr_ewma": 1.22
+    },
+    {
+      "fecha": "2026-07-30",
+      "ua": 280.0,
+      "acwr": 1.22,
+      "acwr_ewma": 1.06
+    },
+    {
+      "fecha": "2026-07-31",
+      "ua": 920.0,
+      "acwr": 1.22,
+      "acwr_ewma": 1.13
+    },
+    {
+      "fecha": "2026-08-01",
+      "ua": 725.0,
+      "acwr": 1.17,
+      "acwr_ewma": 1.13
+    }
+  ],
+  "semanas": [
+    {
+      "semana": "2026-06-08",
+      "carga_ua": 650.8125,
+      "dias_entreno": 1,
+      "monotonia": 1.0,
+      "strain": 650.8125,
+      "max_dia_ua": 690.3000000000001,
+      "jugadores_activos": 16,
+      "cv_entre_jugadores_pct": 3.647563216427434,
+      "delta_pct": null
+    },
+    {
+      "semana": "2026-06-15",
+      "carga_ua": 3442.78125,
+      "dias_entreno": 5.5625,
+      "monotonia": 1.9394517485864131,
+      "strain": 7052.243639877499,
+      "max_dia_ua": 865.5,
+      "jugadores_activos": 16,
+      "cv_entre_jugadores_pct": 22.563685662925494,
+      "delta_pct": 428.99740708729473
+    },
+    {
+      "semana": "2026-06-22",
+      "carga_ua": 1408.1875,
+      "dias_entreno": 3,
+      "monotonia": 0.7909183025573882,
+      "strain": 1273.2997630562784,
+      "max_dia_ua": 898.5,
+      "jugadores_activos": 16,
+      "cv_entre_jugadores_pct": 53.43784689686425,
+      "delta_pct": -59.097386742187005
+    },
+    {
+      "semana": "2026-06-29",
+      "carga_ua": 4326.78125,
+      "dias_entreno": 5.6875,
+      "monotonia": 1.5497398209036226,
+      "strain": 6905.465640315772,
+      "max_dia_ua": 1248.5,
+      "jugadores_activos": 16,
+      "cv_entre_jugadores_pct": 18.294466266841766,
+      "delta_pct": 207.25888775464915
+    },
+    {
+      "semana": "2026-07-06",
+      "carga_ua": 2035.7375,
+      "dias_entreno": 4.25,
+      "monotonia": 0.9193444773611849,
+      "strain": 2012.124255365875,
+      "max_dia_ua": 985.0,
+      "jugadores_activos": 16,
+      "cv_entre_jugadores_pct": 33.64396510611035,
+      "delta_pct": -52.9503022599074
+    },
+    {
+      "semana": "2026-07-13",
+      "carga_ua": 3269.9125,
+      "dias_entreno": 3.875,
+      "monotonia": 1.2614067788104288,
+      "strain": 4857.875827850945,
+      "max_dia_ua": 971.7,
+      "jugadores_activos": 15,
+      "cv_entre_jugadores_pct": 45.81837302594452,
+      "delta_pct": 60.62544900803763
+    },
+    {
+      "semana": "2026-07-20",
+      "carga_ua": 3961.625,
+      "dias_entreno": 5.0625,
+      "monotonia": 1.510973032194309,
+      "strain": 6666.550216689422,
+      "max_dia_ua": 998.5,
+      "jugadores_activos": 15,
+      "cv_entre_jugadores_pct": 33.56349129381708,
+      "delta_pct": 21.15385350525435
+    },
+    {
+      "semana": "2026-07-27",
+      "carga_ua": 4241.9375,
+      "dias_entreno": 5.375,
+      "monotonia": 3.077051256010372,
+      "strain": 14364.644476113575,
+      "max_dia_ua": 1017.0,
+      "jugadores_activos": 15,
+      "cv_entre_jugadores_pct": 31.321760711711182,
+      "delta_pct": 7.075694948411321
+    }
+  ],
+  "densidad": {
+    "dias_entreno": 40,
+    "dias_descanso": 10,
+    "pct_dias_entreno": 80.0,
+    "dias_doble_sesion": 27,
+    "pct_dias_doble": 67.5,
+    "sesiones_por_dia_medio": 1.7,
+    "racha_max_dias_consecutivos": 6,
+    "rachas": [
+      1,
+      6,
+      5,
+      6,
+      3,
+      2,
+      5,
+      6,
+      6
+    ]
+  },
+  "jugadores": [
+    {
+      "jugador": "Yu Zechen",
+      "exposiciones": 60,
+      "disponibilidad_pct": 88.23529411764706,
+      "horas": 102.39666666666668,
+      "ua_total": 27579.0,
+      "ua_semanal_media": 3447.375,
+      "ua_sesion_media": 459.65,
+      "rpe_medio": 4.68,
+      "cv_carga_sesion_pct": 35.87528628481505,
+      "monotonia_media": 1.6739818630482353,
+      "acwr_medio": 1.1357220806770312,
+      "acwr_max": 1.5233292769126507,
+      "pct_semanas_acwr_alto": 17.391304347826086,
+      "partidos": 7
+    },
+    {
+      "jugador": "Xing Weihao",
+      "exposiciones": 60,
+      "disponibilidad_pct": 88.23529411764706,
+      "horas": 102.11999999999999,
+      "ua_total": 27437.9,
+      "ua_semanal_media": 3429.7375,
+      "ua_sesion_media": 457.29833333333335,
+      "rpe_medio": 4.68,
+      "cv_carga_sesion_pct": 37.10002923965043,
+      "monotonia_media": 1.6619316774437654,
+      "acwr_medio": 1.137634119702212,
+      "acwr_max": 1.5391547636577823,
+      "pct_semanas_acwr_alto": 17.391304347826086,
+      "partidos": 7
+    },
+    {
+      "jugador": "Zhang Chenzhifeng",
+      "exposiciones": 59,
+      "disponibilidad_pct": 86.76470588235294,
+      "horas": 101.32833333333335,
+      "ua_total": 27098.35,
+      "ua_semanal_media": 3387.29375,
+      "ua_sesion_media": 459.2940677966102,
+      "rpe_medio": 4.677966101694915,
+      "cv_carga_sesion_pct": 34.66684534545663,
+      "monotonia_media": 1.7030422634881464,
+      "acwr_medio": 1.1485544354436104,
+      "acwr_max": 1.5634841985991703,
+      "pct_semanas_acwr_alto": 26.08695652173913,
+      "partidos": 7
+    },
+    {
+      "jugador": "Wang Lanqin",
+      "exposiciones": 58,
+      "disponibilidad_pct": 85.29411764705883,
+      "horas": 99.43666666666668,
+      "ua_total": 27076.6,
+      "ua_semanal_media": 3384.575,
+      "ua_sesion_media": 466.8379310344828,
+      "rpe_medio": 4.713793103448276,
+      "cv_carga_sesion_pct": 35.8766322961459,
+      "monotonia_media": 1.6192869696730976,
+      "acwr_medio": 1.1027621323316497,
+      "acwr_max": 1.571174125274807,
+      "pct_semanas_acwr_alto": 13.043478260869565,
+      "partidos": 7
+    },
+    {
+      "jugador": "Zhao Sen",
+      "exposiciones": 60,
+      "disponibilidad_pct": 88.23529411764706,
+      "horas": 102.37333333333332,
+      "ua_total": 26741.8,
+      "ua_semanal_media": 3342.725,
+      "ua_sesion_media": 445.69666666666666,
+      "rpe_medio": 4.566666666666666,
+      "cv_carga_sesion_pct": 34.640377987157144,
+      "monotonia_media": 1.7189143435089012,
+      "acwr_medio": 1.1613982649407402,
+      "acwr_max": 1.5781376212584455,
+      "pct_semanas_acwr_alto": 26.08695652173913,
+      "partidos": 7
+    },
+    {
+      "jugador": "Huang",
+      "exposiciones": 56,
+      "disponibilidad_pct": 82.3529411764706,
+      "horas": 98.55,
+      "ua_total": 26554.4,
+      "ua_semanal_media": 3319.3,
+      "ua_sesion_media": 474.1857142857143,
+      "rpe_medio": 4.567857142857143,
+      "cv_carga_sesion_pct": 34.69223780461515,
+      "monotonia_media": 1.6304684805927199,
+      "acwr_medio": 1.0926149926586277,
+      "acwr_max": 1.541731505313696,
+      "pct_semanas_acwr_alto": 17.391304347826086,
+      "partidos": 5
+    },
+    {
+      "jugador": "Li Huyi",
+      "exposiciones": 58,
+      "disponibilidad_pct": 85.29411764705883,
+      "horas": 99.475,
+      "ua_total": 26466.050000000003,
+      "ua_semanal_media": 3308.25625,
+      "ua_sesion_media": 456.3112068965517,
+      "rpe_medio": 4.622413793103449,
+      "cv_carga_sesion_pct": 35.024924891277,
+      "monotonia_media": 1.6246271773857637,
+      "acwr_medio": 1.1015952293049718,
+      "acwr_max": 1.524190049834674,
+      "pct_semanas_acwr_alto": 8.695652173913043,
+      "partidos": 7
+    },
+    {
+      "jugador": "Sun Fuheng",
+      "exposiciones": 60,
+      "disponibilidad_pct": 88.23529411764706,
+      "horas": 101.96833333333333,
+      "ua_total": 25975.15,
+      "ua_semanal_media": 3246.89375,
+      "ua_sesion_media": 432.9191666666667,
+      "rpe_medio": 4.488333333333333,
+      "cv_carga_sesion_pct": 36.075364019799224,
+      "monotonia_media": 1.6562593093797002,
+      "acwr_medio": 1.1850451100500585,
+      "acwr_max": 1.642910191170403,
+      "pct_semanas_acwr_alto": 34.78260869565217,
+      "partidos": 7
+    },
+    {
+      "jugador": "Dai Yanlong",
+      "exposiciones": 52,
+      "disponibilidad_pct": 76.47058823529412,
+      "horas": 89.53999999999999,
+      "ua_total": 23635.6,
+      "ua_semanal_media": 2954.45,
+      "ua_sesion_media": 454.53076923076924,
+      "rpe_medio": 4.515384615384615,
+      "cv_carga_sesion_pct": 37.590086880716406,
+      "monotonia_media": 1.430907643504089,
+      "acwr_medio": 1.2295148387580452,
+      "acwr_max": 1.5436511366583108,
+      "pct_semanas_acwr_alto": 39.130434782608695,
+      "partidos": 3
+    },
+    {
+      "jugador": "Fu Hao",
+      "exposiciones": 51,
+      "disponibilidad_pct": 75.0,
+      "horas": 84.66666666666667,
+      "ua_total": 21778.0,
+      "ua_semanal_media": 2722.25,
+      "ua_sesion_media": 427.01960784313724,
+      "rpe_medio": 4.4372549019607845,
+      "cv_carga_sesion_pct": 35.61984471499144,
+      "monotonia_media": 1.3905342302836916,
+      "acwr_medio": 1.4782681318513822,
+      "acwr_max": 2.022484339116738,
+      "pct_semanas_acwr_alto": 73.91304347826087,
+      "partidos": 3
+    },
+    {
+      "jugador": "Jian Gyuxing",
+      "exposiciones": 44,
+      "disponibilidad_pct": 64.70588235294117,
+      "horas": 76.10166666666667,
+      "ua_total": 20562.75,
+      "ua_semanal_media": 2570.34375,
+      "ua_sesion_media": 467.33522727272725,
+      "rpe_medio": 4.620454545454545,
+      "cv_carga_sesion_pct": 40.13690721300286,
+      "monotonia_media": 1.335775644080297,
+      "acwr_medio": 0.857114089506416,
+      "acwr_max": 2.137247007185024,
+      "pct_semanas_acwr_alto": 21.73913043478261,
+      "partidos": 6
+    },
+    {
+      "jugador": "Whang Ze",
+      "exposiciones": 48,
+      "disponibilidad_pct": 70.58823529411765,
+      "horas": 79.32166666666667,
+      "ua_total": 20541.25,
+      "ua_semanal_media": 2567.65625,
+      "ua_sesion_media": 427.9427083333333,
+      "rpe_medio": 4.514583333333333,
+      "cv_carga_sesion_pct": 37.5669258427847,
+      "monotonia_media": 1.2974599120345396,
+      "acwr_medio": 1.491037166370712,
+      "acwr_max": 2.0428574889174196,
+      "pct_semanas_acwr_alto": 73.91304347826087,
+      "partidos": 3
+    },
+    {
+      "jugador": "Chicken",
+      "exposiciones": 44,
+      "disponibilidad_pct": 64.70588235294117,
+      "horas": 79.15,
+      "ua_total": 20464.5,
+      "ua_semanal_media": 2558.0625,
+      "ua_sesion_media": 465.10227272727275,
+      "rpe_medio": 4.4409090909090905,
+      "cv_carga_sesion_pct": 32.461976138849,
+      "monotonia_media": 1.1534136020122325,
+      "acwr_medio": 0.9636689499620211,
+      "acwr_max": 1.2801879606090363,
+      "pct_semanas_acwr_alto": 0.0,
+      "partidos": 5
+    },
+    {
+      "jugador": "Yang Shouqi",
+      "exposiciones": 46,
+      "disponibilidad_pct": 67.6470588235294,
+      "horas": 76.04666666666667,
+      "ua_total": 19933.0,
+      "ua_semanal_media": 2491.625,
+      "ua_sesion_media": 433.32608695652175,
+      "rpe_medio": 4.541304347826087,
+      "cv_carga_sesion_pct": 35.21270119535363,
+      "monotonia_media": 1.3038083476864735,
+      "acwr_medio": 1.4579004286953192,
+      "acwr_max": 2.2048525413093496,
+      "pct_semanas_acwr_alto": 73.91304347826087,
+      "partidos": 3
+    },
+    {
+      "jugador": "Liu Xingyan",
+      "exposiciones": 43,
+      "disponibilidad_pct": 63.23529411764706,
+      "horas": 75.16666666666667,
+      "ua_total": 19742.6,
+      "ua_semanal_media": 2467.825,
+      "ua_sesion_media": 459.13023255813954,
+      "rpe_medio": 4.437209302325582,
+      "cv_carga_sesion_pct": 36.517744301374584,
+      "monotonia_media": 1.3299788909723527,
+      "acwr_medio": 1.0101962634468484,
+      "acwr_max": 2.1657529680837615,
+      "pct_semanas_acwr_alto": 52.38095238095238,
+      "partidos": 5
+    },
+    {
+      "jugador": "Yu",
+      "exposiciones": 27,
+      "disponibilidad_pct": 39.705882352941174,
+      "horas": 47.025,
+      "ua_total": 11817.449999999999,
+      "ua_semanal_media": 1477.18125,
+      "ua_sesion_media": 437.68333333333334,
+      "rpe_medio": 4.562962962962963,
+      "cv_carga_sesion_pct": 45.921483249223726,
+      "monotonia_media": 1.3379225510024673,
+      "acwr_medio": 0.4381019303041055,
+      "acwr_max": 0.5656550270997551,
+      "pct_semanas_acwr_alto": 0.0,
+      "partidos": 7
+    }
+  ],
+  "calidad": {
+    "sesiones_rpe_colectivo": 34,
+    "pct_sesiones_rpe_colectivo": 50.0,
+    "registros_rpe_colectivo": 452,
+    "pct_registros_rpe_colectivo": 54.72154963680387,
+    "sesiones_dur_individual": 2,
+    "cv_rpe_medio_pct": 2.048260638142218,
+    "primera_sesion_colectiva": "2026-07-06",
+    "codigos_sesion_ausentes": [
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ]
+  },
+  "sesiones": [
+    {
+      "sesion": "S01",
+      "fecha": "2026-06-13",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.647563216427434
+    },
+    {
+      "sesion": "S02",
+      "fecha": "2026-06-15",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.252963208123649
+    },
+    {
+      "sesion": "S03",
+      "fecha": "2026-06-16",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.9943557886467955
+    },
+    {
+      "sesion": "S04",
+      "fecha": "2026-06-17",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.6953180045972225
+    },
+    {
+      "sesion": "S05",
+      "fecha": "2026-06-18",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.260268523941751
+    },
+    {
+      "sesion": "S06",
+      "fecha": "2026-06-19",
+      "n": 12,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.4407933194184
+    },
+    {
+      "sesion": "S07",
+      "fecha": "2026-06-20",
+      "n": 12,
+      "tipo": "Partido",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.263441322429501
+    },
+    {
+      "sesion": "S08",
+      "fecha": "2026-06-22",
+      "n": 12,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.180675710521906
+    },
+    {
+      "sesion": "S13",
+      "fecha": "2026-06-29",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.760016514106183
+    },
+    {
+      "sesion": "S14",
+      "fecha": "2026-06-30",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.447029126877283
+    },
+    {
+      "sesion": "S15",
+      "fecha": "2026-07-01",
+      "n": 16,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.9943557886467955
+    },
+    {
+      "sesion": "S16",
+      "fecha": "2026-07-02",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.949493029077432
+    },
+    {
+      "sesion": "S17",
+      "fecha": "2026-07-03",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.131728127680018
+    },
+    {
+      "sesion": "S18",
+      "fecha": "2026-07-04",
+      "n": 15,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 5.506205366531633
+    },
+    {
+      "sesion": "S19",
+      "fecha": "2026-06-15",
+      "n": 5,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.3200794703733187
+    },
+    {
+      "sesion": "S20",
+      "fecha": "2026-06-16",
+      "n": 4,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.7917905257676794
+    },
+    {
+      "sesion": "S21",
+      "fecha": "2026-06-17",
+      "n": 7,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.7445789292025475
+    },
+    {
+      "sesion": "S22",
+      "fecha": "2026-06-18",
+      "n": 5,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.3200794703733187
+    },
+    {
+      "sesion": "S23",
+      "fecha": "2026-06-19",
+      "n": 4,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.7917905257676794
+    },
+    {
+      "sesion": "S24",
+      "fecha": "2026-06-20",
+      "n": 7,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.7445789292025475
+    },
+    {
+      "sesion": "S25",
+      "fecha": "2026-06-22",
+      "n": 5,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.3200794703733187
+    },
+    {
+      "sesion": "S26",
+      "fecha": "2026-06-23",
+      "n": 12,
+      "tipo": "Partido",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.8579112161340614
+    },
+    {
+      "sesion": "S27",
+      "fecha": "2026-06-24",
+      "n": 4,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.7917905257676794
+    },
+    {
+      "sesion": "S28",
+      "fecha": "2026-06-25",
+      "n": 7,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.7445789292025475
+    },
+    {
+      "sesion": "S29",
+      "fecha": "2026-06-26",
+      "n": 12,
+      "tipo": "Partido",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.8579112161340614
+    },
+    {
+      "sesion": "S30",
+      "fecha": "2026-06-29",
+      "n": 7,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.7445789292025475
+    },
+    {
+      "sesion": "S31",
+      "fecha": "2026-06-30",
+      "n": 16,
+      "tipo": "Partido",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.682918398859848
+    },
+    {
+      "sesion": "S32",
+      "fecha": "2026-07-02",
+      "n": 4,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.7917905257676794
+    },
+    {
+      "sesion": "S33",
+      "fecha": "2026-07-02",
+      "n": 5,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.3200794703733187
+    },
+    {
+      "sesion": "S34",
+      "fecha": "2026-07-03",
+      "n": 13,
+      "tipo": "Partido",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 2.766037856054477
+    },
+    {
+      "sesion": "S35",
+      "fecha": "2026-07-07",
+      "n": 13,
+      "tipo": "Individual",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 3.7427867911390833
+    },
+    {
+      "sesion": "S36",
+      "fecha": "2026-07-07",
+      "n": 12,
+      "tipo": "Partido",
+      "rpe_unico": true,
+      "dur_unica": false,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S37",
+      "fecha": "2026-07-08",
+      "n": 12,
+      "tipo": "Partido",
+      "rpe_unico": true,
+      "dur_unica": false,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S38",
+      "fecha": "2026-07-10",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 6.088106023765494
+    },
+    {
+      "sesion": "S39",
+      "fecha": "2026-07-10",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.97211932219146
+    },
+    {
+      "sesion": "S40",
+      "fecha": "2026-07-11",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": false,
+      "dur_unica": true,
+      "cv_rpe_pct": 4.363929820992154
+    },
+    {
+      "sesion": "S41",
+      "fecha": "2026-07-06",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S42",
+      "fecha": "2026-07-14",
+      "n": 10,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S43",
+      "fecha": "2026-07-14",
+      "n": 10,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S44",
+      "fecha": "2026-07-15",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S45",
+      "fecha": "2026-07-15",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S46",
+      "fecha": "2026-07-16",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S47",
+      "fecha": "2026-07-16",
+      "n": 12,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S48",
+      "fecha": "2026-07-17",
+      "n": 13,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S49",
+      "fecha": "2026-07-18",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S50",
+      "fecha": "2026-07-18",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S51",
+      "fecha": "2026-07-20",
+      "n": 14,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S52",
+      "fecha": "2026-07-20",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S53",
+      "fecha": "2026-07-21",
+      "n": 13,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S54",
+      "fecha": "2026-07-21",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S55",
+      "fecha": "2026-07-22",
+      "n": 13,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S56",
+      "fecha": "2026-07-22",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S57",
+      "fecha": "2026-07-23",
+      "n": 14,
+      "tipo": "Individual",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S58",
+      "fecha": "2026-07-24",
+      "n": 14,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S59",
+      "fecha": "2026-07-24",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S60",
+      "fecha": "2026-07-25",
+      "n": 13,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S61",
+      "fecha": "2026-07-25",
+      "n": 13,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S62",
+      "fecha": "2026-07-27",
+      "n": 14,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S63",
+      "fecha": "2026-07-27",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S64",
+      "fecha": "2026-07-28",
+      "n": 15,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S65",
+      "fecha": "2026-07-28",
+      "n": 15,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S66",
+      "fecha": "2026-07-29",
+      "n": 15,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S67",
+      "fecha": "2026-07-29",
+      "n": 15,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S68",
+      "fecha": "2026-07-30",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S69",
+      "fecha": "2026-07-31",
+      "n": 14,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S70",
+      "fecha": "2026-07-31",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S71",
+      "fecha": "2026-08-01",
+      "n": 14,
+      "tipo": "Gimnasio",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    },
+    {
+      "sesion": "S72",
+      "fecha": "2026-08-01",
+      "n": 14,
+      "tipo": "Pista",
+      "rpe_unico": true,
+      "dur_unica": true,
+      "cv_rpe_pct": 0.0
+    }
+  ]
+}
