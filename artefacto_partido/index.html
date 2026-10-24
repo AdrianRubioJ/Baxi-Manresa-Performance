@@ -86,7 +86,7 @@
         <span class="it"><span class="sw" style="background:var(--s1)"></span>En pista</span>
         <span class="it"><span class="ln" style="background:var(--warn);height:3px"></span>Turno ≥ 8 min</span>
         <span class="it"><span class="sw" style="background:var(--warn);border-radius:50%"></span>Chriss eliminado por faltas (3C 6:00)</span>
-        <span class="it"><span class="sw" style="background:var(--crit);border-radius:50%"></span>#31 esguince (4C 4:30)</span>
+        <span class="it"><span class="sw" style="background:var(--crit);border-radius:50%"></span>Chenzhifeng, esguince (4C 4:30)</span>
         <span class="it"><span style="color:var(--ink-2)">▼ tiempo muerto</span></span>
       </p>
     </div>
@@ -209,13 +209,27 @@
           <p>
             Cinco faltas en 15:54 — una cada 3:11. El interior fichado se queda sin partido
             a 6:00 del 3º cuarto y el equipo juega <b>los últimos 16 minutos con ocho</b>.
-            Su relevo es el #31, que nunca pisó la pista con él (0:00 compartidos) y que a
-            4:30 del final se retira con un <b>esguince de tobillo</b>. Las dos bajas caen
-            sobre el mismo puesto.
+            Su relevo es Zhang Chenzhifeng (#31), que nunca pisó la pista con él
+            (0:00 compartidos) y que a 4:30 del final se retira con un
+            <b>esguince de tobillo</b>. Las dos bajas caen sobre el mismo puesto.
           </p>
-          <p class="fix"><b>Pendiente</b>Abrir el episodio del #31 en la base Lesiones:
-            fecha, mecanismo, localización y días de baja. Es el primer numerador de la
-            serie epidemiológica, sobre unas horas-atleta que ya se registran.</p>
+        </div>
+        <div class="finding">
+          <span class="chip crit"><i></i>Lesión</span>
+          <h3>El jugador que se lesiona ya estaba marcado como «Carga modificada»</h3>
+          <p>
+            Zhang Chenzhifeng figura con ese estado en Notion desde antes de este partido.
+            Jugó 15:45, en cuatro turnos, y se retiró con el esguince a 4:30 del final.
+            No hay relación causal demostrable con un solo caso, pero es exactamente la
+            cadena que el registro de lesiones existe para capturar: un jugador señalado,
+            su exposición del día, y el episodio.
+          </p>
+          <p class="fix"><b>Antes de calcular nada</b>Su histórico de pretemporada está
+            inflado un 10 % por seis filas duplicadas en <i>Carga diaria</i>. Hay que
+            limpiarlas primero, o la carga previa a la lesión saldrá mal. Y abrir el
+            episodio en la base <b>Lesiones</b> con fecha, mecanismo, localización y días
+            de baja: es el primer numerador de la serie epidemiológica, sobre unas
+            horas-atleta que ya se registran.</p>
         </div>
         <div class="finding">
           <span class="chip mute"><i></i>Cierre</span>
@@ -246,16 +260,15 @@
       <div class="findings" id="f-correcciones"></div>
       <dl class="defs">
         <div class="def"><dt>Duración del cuarto</dt>
-          <dd>Se asume reglamento FIBA, <b>4 × 10 minutos</b>. Ningún evento del log supera
-          el 9:40 y los julios de este año también fueron partidos de 40 minutos. Si fue
-          reglamento CBA (4 × 12), todos los totales suben: el #2 pasaría a
-          <b>38:42</b>, el #9 a 35:40 y el #21 a 35:10.</dd></div>
+          <dd><b>4 × 10 minutos</b>, confirmado por el staff. Encaja con el log: ningún
+          evento supera el 9:40 y los minutos suman exactamente 50:00 por cuarto.</dd></div>
         <div class="def"><dt>Dorsales</dt>
           <dd><b>#2 Cooper</b> sale del propio log («Cooper todo el cuarto» en el 2º: de
-          los cinco que lo empiezan es el único sin salida registrada). <b>#32 Chriss</b> y
-          <b>#0 Edwards</b> los confirma el staff. El <b>#31</b> es interior: es el relevo
-          directo de Chriss y no comparte pista con él ni un segundo. Los cinco restantes
-          (#9, #21, #37, #7, #1) están pendientes de asignar.</dd></div>
+          los cinco que lo empiezan es el único sin salida registrada). <b>#32 Chriss</b>,
+          <b>#0 Edwards</b> y <b>#31 Zhang Chenzhifeng</b> los confirma el staff — y el #31
+          coincide con lo que ya apuntaba el log, porque es el relevo directo de Chriss y no
+          comparte pista con él ni un segundo. Los cinco restantes (#9, #21, #37, #7, #1)
+          están pendientes de asignar.</dd></div>
         <div class="def"><dt>Carga en UA</dt>
           <dd><code>minutos × RPE</code>. Se aplica un RPE de <b>8,5</b>, el que el equipo
           usó en sus partidos de julio. Al ser un valor único para todos, la carga es hoy

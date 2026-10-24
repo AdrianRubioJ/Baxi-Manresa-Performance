@@ -10,7 +10,7 @@
       "ellos": 93
     },
     "duracion_cuarto_s": 600,
-    "nota_duracion": "Se asume reglamento FIBA (4x10'). Ningun evento del log supera 9:40 y la suma cuadra en 50:00 por cuarto. Si el partido fue 4x12' (CBA) hay que recalcular: ver salida alternativa."
+    "nota_duracion": "Confirmado por el staff: cuartos de 10 minutos. La suma cuadra en 50:00 por cuarto y ningun evento del log supera el 9:40."
   },
   "parciales": [
     {
@@ -327,12 +327,14 @@
   "identificacion": {
     "Cooper": "2",
     "razon": "El log anota 'Cooper todo el cuarto' en el 2C. De los cinco que empiezan ese cuarto (2,0,7,1,31) el unico sin ninguna salida registrada es el 2. Coincide ademas con 'rotaciones muy largas' en el 1C (primer turno de 6:27) y con las dos notas de cansancio del 3C.",
-    "confirmado_staff": "#32 Marquees Chriss y #0 Kyler Edwards",
-    "deducido": "#31 es el relevo directo de Chriss: 0:00 compartidos en pista pese a jugar 15:45 y 15:54 respectivamente (si fuesen independientes se esperarian ~6 min juntos). Es por tanto un interior nacional del primer equipo."
+    "confirmado_staff": "#32 Marquees Chriss, #0 Kyler Edwards y #31 Zhang Chenzhifeng",
+    "deducido": "#31 es el relevo directo de Chriss: 0:00 compartidos en pista pese a jugar 15:45 y 15:54 respectivamente (si fuesen independientes se esperarian ~6 min juntos). Es por tanto un interior nacional del primer equipo.",
+    "nota_C": "La 'C' de la nota del 1C ('Rotaciones muy largas Cooper, C, Cansados') es Wuchang Ze. En Notion su ficha figura como 'Whang Ze': hay que corregir el nombre."
   },
   "dorsales": {
     "2": "Sharife Cooper",
     "32": "Marquees Chriss",
-    "0": "Kyler Edwards"
+    "0": "Kyler Edwards",
+    "31": "Zhang Chenzhifeng"
   }
 }
