@@ -1,0 +1,365 @@
+<title>Rotaciones vs Sichuan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilos.css">
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="id-block">
+      <div class="crest"><span></span><p class="eyebrow">Liaoning Leopards · Temporada 2026-27</p></div>
+      <h1>Rotaciones vs Sichuan</h1>
+      <div class="meta">
+        <div><b>Viernes 23 oct 2026</b></div>
+        <div><b>104 – 93</b> · victoria</div>
+        <div><b>9</b> jugadores</div>
+        <div><b>25</b> cambios en 17 paradas</div>
+      </div>
+    </div>
+    <div class="id-block" style="min-width:auto">
+      <p class="eyebrow">Parciales</p>
+      <div class="meta" style="gap:4px 14px">
+        <div>1C <b>30-23</b></div><div>2C <b>29-29</b></div>
+        <div>3C <b>25-22</b></div><div>4C <b>20-19</b></div>
+      </div>
+      <p style="font-size:.8rem;color:var(--ink-2);max-width:32ch">
+        Por delante todo el partido salvo el empate a 61 en el 3º cuarto.
+      </p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" style="padding-block:20px 0">
+  <div class="alert" role="status">
+    <svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="10" cy="10" r="8.6" stroke="var(--crit)" stroke-width="1.7"/>
+      <path d="M10 5.6v5.2" stroke="var(--crit)" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="10" cy="14.1" r="1.05" fill="var(--crit)"/>
+    </svg>
+    <div>
+      <h3>Esguince de tobillo del #31 a 4:30 del final</h3>
+      <p>
+        Primer episodio de lesión registrado. Exposición de ese día antes del
+        esguince: <b>15:45</b>, en su cuarto turno, a 2:57 de haber entrado.
+        Hay que abrirle ficha en la base <b>Lesiones</b> con fecha, mecanismo
+        y días de baja: es el numerador que falta para calcular incidencia
+        sobre las horas-atleta que ya se registran.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" style="padding-block:20px 0">
+  <div class="tiles">
+    <div class="tile"><span class="k">Minutos repartidos</span>
+      <span class="v">200</span><span class="u">5 posiciones × 40 min</span></div>
+    <div class="tile"><span class="k">Media por jugador</span>
+      <span class="v">22:12</span><span class="u">rango 15:45 – 30:42</span></div>
+    <div class="tile"><span class="k">Reparto</span>
+      <span class="v">66,8 %</span><span class="u">de los minutos, en 5 jugadores</span></div>
+    <div class="tile"><span class="k">Turno medio</span>
+      <span class="v">5:22</span><span class="u">6 turnos de 8 min o más</span></div>
+    <div class="tile"><span class="k">Turno más largo</span>
+      <span class="v" style="color:var(--crit-ink)">13:23</span>
+      <span class="u">#9, del 3º al 4º cuarto</span></div>
+    <div class="tile"><span class="k">Carga de partido</span>
+      <span class="v">1.700</span><span class="u">UA estimadas · RPE 8,5</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ============ Gantt ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">Línea de tiempo</p>
+      <h2>Quién estaba en pista y cuándo</h2>
+      <p class="lead">
+        Cada barra es un turno continuado en pista. Los turnos que cruzan el descanso
+        corto entre cuartos (2 min) se dibujan enteros, porque siguen siendo un mismo
+        esfuerzo; el descanso largo sí corta el turno. La banda ámbar en el borde inferior
+        de una barra marca un turno de 8 minutos o más.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="chart" id="c-gantt"></div>
+      <p class="legend">
+        <span class="it"><span class="sw" style="background:var(--s1)"></span>En pista</span>
+        <span class="it"><span class="ln" style="background:var(--warn);height:3px"></span>Turno ≥ 8 min</span>
+        <span class="it"><span class="sw" style="background:var(--warn);border-radius:50%"></span>#32 eliminado por faltas (3C 6:00)</span>
+        <span class="it"><span class="sw" style="background:var(--crit);border-radius:50%"></span>#31 esguince (4C 4:30)</span>
+        <span class="it"><span style="color:var(--ink-2)">▼ tiempo muerto</span></span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ Minutos ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">Reparto de minutos</p>
+      <h2>Tres jugadores en 30 minutos, y una rotación de nueve para cinco puestos</h2>
+      <p class="lead">
+        Con nueve jugadores para cinco posiciones, siempre hay un puesto sin relevo
+        directo. El #7 cubre dos (releva al #37 y al #9), y eso es exactamente lo que
+        empuja al #9 y al #2 por encima de los 29 minutos. El coeficiente de variación
+        de los minutos es del 27,8 %.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="ctrl">
+        <div class="seg" role="group" aria-label="Métrica del reparto">
+          <button type="button" data-m="segundos" aria-pressed="true">Minutos</button>
+          <button type="button" data-m="turno_max" aria-pressed="false">Turno más largo</button>
+          <button type="button" data-m="descanso_medio" aria-pressed="false">Descanso medio</button>
+          <button type="button" data-m="carga_ua" aria-pressed="false">Carga</button>
+        </div>
+      </div>
+      <div class="chart" id="c-barras"></div>
+      <div class="tscroll">
+        <table>
+          <caption>Vista tabla · pulsa una cabecera para ordenar</caption>
+          <thead><tr>
+            <th scope="col" class="sortable" data-k="jugador">Dorsal</th>
+            <th scope="col" class="sortable" data-k="segundos">Minutos</th>
+            <th scope="col" class="sortable" data-k="pct_partido">% partido</th>
+            <th scope="col" class="sortable" data-k="c1">1C</th>
+            <th scope="col" class="sortable" data-k="c2">2C</th>
+            <th scope="col" class="sortable" data-k="c3">3C</th>
+            <th scope="col" class="sortable" data-k="c4">4C</th>
+            <th scope="col" class="sortable" data-k="turnos">Turnos</th>
+            <th scope="col" class="sortable" data-k="turno_medio">T. medio</th>
+            <th scope="col" class="sortable" data-k="turno_max">T. máx</th>
+            <th scope="col" class="sortable" data-k="descanso_medio">Desc. medio</th>
+            <th scope="col" class="sortable" data-k="carga_ua">Carga UA</th>
+          </tr></thead>
+          <tbody id="t-jug"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Partes ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">Distribución por partes</p>
+      <h2>El #2 jugó 17:45 de los primeros 20 minutos</h2>
+      <p class="lead">
+        El 88,8 % de la primera parte. Su secuencia fue 6:27 en pista, 2:15 de banquillo
+        y un turno de <b>11:18</b> que cruza el final del 1º cuarto. Las cuatro notas de
+        cansancio del observador caen todas sobre él, y la línea de tiempo explica por qué:
+        es a la vez el que más minutos acumula y el que menos descansa entre turnos (1:46 de media).
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="chart" id="c-partes"></div>
+      <p class="legend">
+        <span class="it"><span class="sw" style="background:var(--s1)"></span>1ª parte</span>
+        <span class="it"><span class="sw" style="background:var(--s2)"></span>2ª parte</span>
+        <span style="color:var(--ink-3)">Cada parte son 20 minutos.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ Hallazgos ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">Lectura</p>
+      <h2>Lo que dice el reparto</h2>
+    </div>
+    <div class="sec-body">
+      <div class="findings">
+        <div class="finding">
+          <span class="chip crit"><i></i>Carga</span>
+          <h3>El #2 acumula 30:42 sin apenas descanso</h3>
+          <p>
+            Seis turnos, 1:46 de descanso medio entre ellos — la cifra más baja del equipo,
+            menos de la mitad que el siguiente. Es la peor combinación posible: máximo
+            volumen y mínima recuperación entre esfuerzos. Su turno de 11:18 del 1º al 2º
+            cuarto es el segundo más largo del partido.
+          </p>
+          <p class="fix"><b>Dato que falta</b>Este jugador no tiene ni un solo registro de
+            carga en el histórico de pretemporada. Está asumiendo el mayor volumen del
+            equipo sin ventana crónica con la que compararlo.</p>
+        </div>
+        <div class="finding">
+          <span class="chip ser"><i></i>Estructura</span>
+          <h3>El #9 encadena 13:23 seguidos entre el 3º y el 4º cuarto</h3>
+          <p>
+            Jugó el tercer cuarto completo y siguió hasta el 6:37 del cuarto. Es el turno
+            continuado más largo del partido y sólo hizo 4 turnos en 29:40, porque comparte
+            relevo (el #7) con el #37.
+          </p>
+        </div>
+        <div class="finding">
+          <span class="chip ser"><i></i>Rendimiento</span>
+          <h3>El quinteto titular abre la segunda parte con un 2-9 en contra</h3>
+          <p>
+            Del 59-52 del descanso al empate a 61 en sólo 1:35, con los cinco titulares en
+            pista y tiempo muerto obligado. Tres de esos cinco venían de cargas altas en la
+            primera parte: el #2 con 17:45, el #9 con 15:13 y el #32 con 11:54.
+            Tras abrir la rotación en el 6:54 (cambio doble), el equipo ganó el resto del
+            cuarto por 23-13.
+          </p>
+          <p class="fix"><b>Matiz</b>Son 95 segundos: suficiente para señalarlo, no para
+            atribuirlo a la fatiga. Con el marcador anotado en cada cambio se podría medir
+            el +/− de cada quinteto y resolverlo.</p>
+        </div>
+        <div class="finding">
+          <span class="chip warn"><i></i>Disponibilidad</span>
+          <h3>Dos bajas en pista: faltas y lesión</h3>
+          <p>
+            El #32 se elimina por faltas a 6:00 del 3º cuarto con sólo 15:54 jugados, y a
+            partir de ahí el equipo rota con ocho. El #31 se retira con un esguince de
+            tobillo a 4:30 del final. Ambas cosas reducen minutos disponibles y empujan
+            carga hacia quien ya iba cargado.
+          </p>
+        </div>
+        <div class="finding">
+          <span class="chip mute"><i></i>Cierre</span>
+          <h3>El quinteto final no es el titular</h3>
+          <p>
+            En los últimos 5 minutos los que más juegan son el #21 y el #7 (5:00 cada uno)
+            y el #1 (4:30). El #2 cierra con 2:03 y el #9 con 1:04. Con el partido resuelto
+            (+11), el banquillo administra el final — buena señal de gestión de carga.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Método ============ -->
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">Método y supuestos</p>
+      <h2>Cómo se ha reconstruido esto, y qué hay que confirmar</h2>
+      <p class="lead">
+        El log es una anotación en vivo, así que tiene las lagunas propias del formato.
+        La reconstrucción cuadra: en todo momento hay cinco jugadores en pista y los
+        minutos suman exactamente 200. Pero cuatro puntos descansan sobre una
+        interpretación, y conviene validarlos.
+      </p>
+    </div>
+    <div class="sec-body">
+      <div class="findings" id="f-correcciones"></div>
+      <dl class="defs">
+        <div class="def"><dt>Duración del cuarto</dt>
+          <dd>Se asume reglamento FIBA, <b>4 × 10 minutos</b>. Ningún evento del log supera
+          el 9:40 y los julios de este año también fueron partidos de 40 minutos. Si fue
+          reglamento CBA (4 × 12), todos los totales suben: el #2 pasaría a
+          <b>38:42</b>, el #9 a 35:40 y el #21 a 35:10.</dd></div>
+        <div class="def"><dt>Identificación de Cooper</dt>
+          <dd>Cooper es el <b>#2</b>. El log anota «Cooper todo el cuarto» en el 2º y, de
+          los cinco que lo empiezan, el #2 es el único sin ninguna salida registrada.
+          Encaja también con las notas de cansancio del 1º y el 3º.</dd></div>
+        <div class="def"><dt>Carga en UA</dt>
+          <dd><code>minutos × RPE</code>. Se aplica un RPE de <b>8,5</b>, el que el equipo
+          usó en sus partidos de julio. Al ser un valor único para todos, la carga es hoy
+          sólo una reescritura de los minutos: no diferencia esfuerzos.</dd></div>
+        <div class="def"><dt>Turno continuado</dt>
+          <dd>Se unen los turnos separados únicamente por el descanso corto entre cuartos
+          (2 min), porque el esfuerzo sigue siendo el mismo. El descanso largo sí corta.</dd></div>
+      </dl>
+      <div class="road">
+        <div class="step"><div class="b">
+          <h3>Rellenar el campo <code>Dorsal</code> en la base Jugadores</h3>
+          <p>Está vacío en 16 de las 20 fichas, así que estos nueve números no se pueden
+             cruzar con el histórico de carga. Sin eso, el partido queda como un dato suelto.</p>
+        </div><span class="chip good c"><i></i>Coste mínimo</span></div>
+        <div class="step"><div class="b">
+          <h3>Anotar el marcador en cada cambio</h3>
+          <p>Es la única pieza que falta para calcular el +/− de cada quinteto y responder
+             si la apertura del 3º cuarto fue fatiga o un mal arranque.</p>
+        </div><span class="chip good c"><i></i>Coste bajo</span></div>
+        <div class="step"><div class="b">
+          <h3>Recoger el RPE individual al acabar</h3>
+          <p>Un jugador de 30 minutos y otro de 15 no perciben el mismo esfuerzo. Hasta
+             tenerlo, la carga individual es minutos disfrazados.</p>
+        </div><span class="chip good c"><i></i>Coste bajo</span></div>
+        <div class="step"><div class="b">
+          <h3>Abrir el episodio del #31 en la base Lesiones</h3>
+          <p>Fecha, mecanismo (sin contacto / contacto), localización, días de baja y
+             relación con la sesión. Es el primer numerador de la serie epidemiológica.</p>
+        </div><span class="chip warn c"><i></i>Coste medio</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <b>Límites.</b> Un partido no es una muestra: esto describe un reparto, no un patrón.
+      Sin el marcador por cambio no hay +/− ni impacto de quinteto. Sin RPE individual la
+      carga es proporcional a los minutos por construcción. Sin carga externa (GPS,
+      acelerometría, saltos) falta la carga mecánica, que en baloncesto es determinante.
+      Los minutos de banquillo no equivalen a recuperación completa.
+    </p>
+    <p>
+      Reconstruido del log de cambios del 23-oct-2026 con
+      <code>analisis/analizar_partido.py</code>. Timeline verificado: cinco jugadores en
+      pista en todo momento y 200:00 repartidos.
+    </p>
+  </footer>
+</main>
+
+<script src="datos.js"></script>
+<script src="graficos.js"></script>
+<script>
+(function(){
+  "use strict";
+  const D = window.PARTIDO, V = window.VIZ, f = V.fmt, mmss = V.mmss;
+  const esc = s => String(s).replace(/[&<>"]/g, c =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  V.gantt(document.getElementById("c-gantt"));
+  V.partes(document.getElementById("c-partes"));
+
+  const host = document.getElementById("c-barras");
+  const btns = document.querySelectorAll("[data-m]");
+  function setM(m){
+    btns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.m === m)));
+    V.barras(host, m);
+  }
+  btns.forEach(b => b.addEventListener("click", () => setM(b.dataset.m)));
+  setM("segundos");
+
+  /* Tabla de jugadores, ordenable */
+  const tb = document.getElementById("t-jug");
+  const val = (p, k) => k === "jugador" ? Number(p.jugador)
+    : k.startsWith("c") && k.length === 2 ? p.por_cuarto[k[1]] : p[k];
+  let orden = { k: "segundos", dir: -1 };
+  function pinta(){
+    const J = D.jugadores.slice().sort((a,b) => orden.dir * (val(a,orden.k) - val(b,orden.k)));
+    tb.innerHTML = J.map(p => {
+      const pc = p.por_cuarto;
+      const flag = p.segundos >= 1740 ? "flag" : p.descanso_medio < 150 ? "flag-w" : "";
+      return `<tr class="${flag}">
+        <th scope="row">#${p.jugador}</th>
+        <td class="n">${mmss(p.segundos)}</td>
+        <td class="n">${f(p.pct_partido,1)}</td>
+        <td class="n">${mmss(pc["1"])}</td><td class="n">${mmss(pc["2"])}</td>
+        <td class="n">${mmss(pc["3"])}</td><td class="n">${mmss(pc["4"])}</td>
+        <td class="n">${p.turnos}</td><td class="n">${mmss(p.turno_medio)}</td>
+        <td class="n"${p.turno_max >= 480 ? ' style="color:var(--crit-ink);font-weight:700"' : ""}>${mmss(p.turno_max)}</td>
+        <td class="n"${p.descanso_medio < 150 ? ' style="color:var(--warn-ink);font-weight:700"' : ""}>${mmss(p.descanso_medio)}</td>
+        <td class="n">${f(p.carga_ua)}</td></tr>`;
+    }).join("");
+    document.querySelectorAll("th.sortable").forEach(th => {
+      if (th.dataset.k === orden.k) th.setAttribute("aria-sort", orden.dir === 1 ? "ascending" : "descending");
+      else th.removeAttribute("aria-sort");
+    });
+  }
+  document.querySelectorAll("th.sortable").forEach(th => {
+    th.addEventListener("click", () => {
+      const k = th.dataset.k;
+      orden = { k, dir: orden.k === k ? -orden.dir : -1 };
+      pinta();
+    });
+  });
+  pinta();
+
+  /* Correcciones aplicadas al log */
+  document.getElementById("f-correcciones").innerHTML = D.correcciones.map(c => `
+    <div class="finding">
+      <span class="chip ${c.inferido ? "warn" : "mute"}"><i></i>${c.inferido ? "Inferido" : "Corregido"}</span>
+      <h3>${c.inferido ? "Reentrada no registrada" : "Cambio imposible"} · ${c.c}º cuarto, ${esc(c.t)}</h3>
+      <p>${esc(c.texto)}</p>
+    </div>`).join("");
+})();
+</script>

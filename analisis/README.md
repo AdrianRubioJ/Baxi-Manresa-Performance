@@ -38,3 +38,23 @@ es la versión **deduplicada**. La base viva de Notion tiene 832 filas: las 6
 sobrantes son duplicados de Zhang Chenzhifeng entre el 29-jul y el 1-ago
 (detalle en §2.1 del informe). Ambas fuentes cubren el mismo rango,
 2026-06-13 → 2026-08-01.
+
+## Partidos
+
+| Fichero | Qué es |
+|---|---|
+| `analizar_partido.py` | Reconstruye el quinteto en pista a partir de un log de cambios y calcula minutos, turnos, descansos y carga |
+| `partidos/*.json` | Log de cambios de cada partido, con las correcciones y supuestos anotados en el propio fichero |
+| `salidas/partidos/` | Salidas generadas |
+| `../artefacto_partido/` | Informe web del partido (gantt de rotaciones) |
+
+```bash
+python analisis/analizar_partido.py analisis/partidos/2026-10-23_sichuan.json \
+    --salidas analisis/salidas/partidos
+python analisis/analizar_partido.py <json> --cuarto-s 720   # reglamento 4x12'
+python analisis/analizar_partido.py <json> --rpe 8.5
+```
+
+El script valida la reconstrucción: avisa si en algún momento no hay cinco
+jugadores en pista o si un cambio es imposible. Los minutos deben sumar
+`5 x duración del partido`.
