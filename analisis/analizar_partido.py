@@ -126,6 +126,8 @@ def analizar(cfg, cuarto_s, rpe):
         descansos = [trs[i + 1][0] - trs[i][1] for i in range(len(trs) - 1)]
         filas.append({
             "jugador": j,
+            "nombre": cfg.get("dorsales", {}).get(j),
+            "etiqueta": f"#{j} {cfg['dorsales'][j].split()[-1]}" if j in cfg.get("dorsales", {}) else f"#{j}",
             "segundos": tot,
             "min": tot / 60,
             "pct_partido": 100 * tot / total_s,
@@ -211,11 +213,11 @@ def main():
     p = cfg["partido"]
     print(f"{p['fecha']} vs {p['rival']} — {p['resultado']['nosotros']}-{p['resultado']['ellos']}")
     print(f"Cuartos de {cuarto_s//60}' | RPE aplicado {a.rpe}\n")
-    print(f"{'#':>4} {'MIN':>6} {'%':>5} {'C1':>5} {'C2':>5} {'C3':>5} {'C4':>5} "
+    print(f"{'#':>14} {'MIN':>6} {'%':>5} {'C1':>5} {'C2':>5} {'C3':>5} {'C4':>5} "
           f"{'trn':>3} {'medio':>6} {'MAX':>6} {'desc':>6} {'UA':>5}")
     for f in res["jugadores"]:
         pc = f["por_cuarto"]
-        print(f"{f['jugador']:>4} {mmss(f['segundos']):>6} {f['pct_partido']:5.1f} "
+        print(f"{f['etiqueta']:>14} {mmss(f['segundos']):>6} {f['pct_partido']:5.1f} "
               f"{mmss(pc[1]):>5} {mmss(pc[2]):>5} {mmss(pc[3]):>5} {mmss(pc[4]):>5} "
               f"{f['turnos']:>3} {mmss(f['turno_medio']):>6} {mmss(f['turno_max']):>6} "
               f"{mmss(f['descanso_medio']):>6} {f['carga_ua']:5.0f}")

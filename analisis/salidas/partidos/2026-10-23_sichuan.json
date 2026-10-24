@@ -23,6 +23,8 @@
   "jugadores": [
     {
       "jugador": "2",
+      "nombre": "Sharife Cooper",
+      "etiqueta": "#2 Cooper",
       "segundos": 1842.0,
       "min": 30.7,
       "pct_partido": 76.75,
@@ -90,6 +92,8 @@
     },
     {
       "jugador": "9",
+      "nombre": null,
+      "etiqueta": "#9",
       "segundos": 1780.0,
       "min": 29.666666666666668,
       "pct_partido": 74.16666666666667,
@@ -143,6 +147,8 @@
     },
     {
       "jugador": "21",
+      "nombre": null,
+      "etiqueta": "#21",
       "segundos": 1750.0,
       "min": 29.166666666666668,
       "pct_partido": 72.91666666666667,
@@ -196,6 +202,8 @@
     },
     {
       "jugador": "37",
+      "nombre": null,
+      "etiqueta": "#37",
       "segundos": 1352.0,
       "min": 22.533333333333335,
       "pct_partido": 56.333333333333336,
@@ -256,6 +264,8 @@
     },
     {
       "jugador": "7",
+      "nombre": null,
+      "etiqueta": "#7",
       "segundos": 1295.0,
       "min": 21.583333333333332,
       "pct_partido": 53.958333333333336,
@@ -309,6 +319,8 @@
     },
     {
       "jugador": "1",
+      "nombre": null,
+      "etiqueta": "#1",
       "segundos": 1073.0,
       "min": 17.883333333333333,
       "pct_partido": 44.708333333333336,
@@ -355,6 +367,8 @@
     },
     {
       "jugador": "0",
+      "nombre": "Kyler Edwards",
+      "etiqueta": "#0 Edwards",
       "segundos": 1009.0,
       "min": 16.816666666666666,
       "pct_partido": 42.041666666666664,
@@ -415,6 +429,8 @@
     },
     {
       "jugador": "32",
+      "nombre": "Marquees Chriss",
+      "etiqueta": "#32 Chriss",
       "segundos": 954.0,
       "min": 15.9,
       "pct_partido": 39.75,
@@ -461,6 +477,8 @@
     },
     {
       "jugador": "31",
+      "nombre": null,
+      "etiqueta": "#31",
       "segundos": 945.0,
       "min": 15.75,
       "pct_partido": 39.375,

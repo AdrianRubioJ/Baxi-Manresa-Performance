@@ -62,7 +62,7 @@
   /* =================================================================== */
   function gantt(host) {
     const J = D.jugadores;                       // ya viene ordenado por minutos
-    const rowH = 30, w = 980, m = { t: 46, r: 16, b: 34, l: 54 };
+    const rowH = 30, w = 980, m = { t: 46, r: 16, b: 34, l: 104 };
     const h = m.t + J.length * rowH + m.b, iw = w - m.l - m.r;
     const x = s => m.l + (s / TOT) * iw;
     const svg = el("svg", { viewBox: `0 0 ${w} ${h}`, role: "img",
@@ -103,7 +103,7 @@
         fill: "var(--surface-3)", "fill-opacity": ".55" }));
       const nm = el("text", { class: "tk", x: m.l - 10, y: cy + 4, "text-anchor": "end",
         fill: "var(--ink)", "font-weight": "600", "font-size": "12" });
-      nm.textContent = "#" + p.jugador; svg.appendChild(nm);
+      nm.textContent = p.etiqueta; svg.appendChild(nm);
 
       p.detalle_turnos.forEach(t => {
         const bx = x(t.ini), bw = Math.max(3, x(t.fin) - x(t.ini));
@@ -123,7 +123,7 @@
             "font-family": '"IBM Plex Mono", monospace' });
           l.textContent = mmss(t.dur); g.appendChild(l);
         }
-        const html = `<div class="t">#${p.jugador} · turno de ${mmss(t.dur)}</div>` +
+        const html = `<div class="t">${p.etiqueta} · turno de ${mmss(t.dur)}</div>` +
           row("Entra", reloj(t.ini)) + row("Sale", reloj(t.fin - 1)) +
           (t.puente ? row("Cruza el descanso corto", "sí", true) : "") +
           (largo ? row("Turno largo", "≥ 8 min", true) : "") +
@@ -170,7 +170,7 @@
   function barras(host, clave) {
     const M = MET[clave];
     const J = D.jugadores.slice().sort((a, b) => b[clave] - a[clave]);
-    const rowH = 26, w = 940, m = { t: 26, r: 76, b: 12, l: 56 };
+    const rowH = 26, w = 940, m = { t: 26, r: 76, b: 12, l: 104 };
     const h = m.t + J.length * rowH + m.b, iw = w - m.l - m.r;
     const esT = M.t === "tiempo";
     const max = Math.max(...J.map(p => p[clave]));
@@ -195,11 +195,11 @@
         height: 16, rx: 4, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }));
       const nm = el("text", { class: "tk", x: m.l - 10, y: cy + 4, "text-anchor": "end",
         fill: "var(--ink)", "font-weight": "600" });
-      nm.textContent = "#" + p.jugador; svg.appendChild(nm);
+      nm.textContent = p.etiqueta; svg.appendChild(nm);
       const vl = el("text", { class: "vl", x: x(p[clave]) + 8, y: cy + 4 });
       vl.textContent = esT ? mmss(p[clave]) : fmt(p[clave]) + " UA";
       g.appendChild(vl);
-      const html = `<div class="t">#${p.jugador}</div>` +
+      const html = `<div class="t">${p.etiqueta}</div>` +
         row("Minutos", mmss(p.segundos) + ` (${fmt(p.pct_partido, 1)} %)`) +
         row("Turnos", p.turnos) +
         row("Turno más largo", mmss(p.turno_max)) +
@@ -226,7 +226,7 @@
   /* =================================================================== */
   function partes(host) {
     const J = D.jugadores.slice().sort((a, b) => b.primera_parte - a.primera_parte);
-    const rowH = 34, w = 940, m = { t: 26, r: 70, b: 12, l: 56 };
+    const rowH = 34, w = 940, m = { t: 26, r: 70, b: 12, l: 104 };
     const h = m.t + J.length * rowH + m.b, iw = w - m.l - m.r;
     const top = CS * 2;                       // una parte completa
     const x = v => m.l + (v / top) * iw;
@@ -244,12 +244,12 @@
       const cy = m.t + i * rowH + rowH / 2;
       const nm = el("text", { class: "tk", x: m.l - 10, y: cy + 4, "text-anchor": "end",
         fill: "var(--ink)", "font-weight": "600" });
-      nm.textContent = "#" + p.jugador; svg.appendChild(nm);
+      nm.textContent = p.etiqueta; svg.appendChild(nm);
       [["primera_parte", "var(--s1)", -9], ["segunda_parte", "var(--s2)", 1]].forEach(([k, col, dy]) => {
         const g = el("g", { class: "bar", tabindex: "0" });
         g.appendChild(el("rect", { x: m.l, y: cy + dy, width: Math.max(2, x(p[k]) - m.l),
           height: 8, rx: 3, fill: col, stroke: "var(--surface)", "stroke-width": 1.5 }));
-        const html = `<div class="t">#${p.jugador}</div>` +
+        const html = `<div class="t">${p.etiqueta}</div>` +
           row("1ª parte", mmss(p.primera_parte) + ` (${fmt(100 * p.primera_parte / top, 0)} %)`) +
           row("2ª parte", mmss(p.segunda_parte) + ` (${fmt(100 * p.segunda_parte / top, 0)} %)`) +
           row("Total", mmss(p.segundos), true);

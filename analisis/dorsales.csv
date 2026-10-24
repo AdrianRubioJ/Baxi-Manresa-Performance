@@ -1,0 +1,13 @@
+# Mapa dorsal -> jugador. Enlaza los logs de partido (que solo traen numero)
+# con la base Jugadores de Notion (que solo trae nombre).
+# origen: confirmado = dicho por el staff | deducido = inferido del log | pendiente
+dorsal,jugador,grupo,plantilla,origen,evidencia
+2,Sharife Cooper,Guard,Primer equipo,confirmado,"El log anota 'Cooper todo el cuarto' en el 2C; de los cinco que lo empiezan el #2 es el unico sin salida registrada"
+32,Marquees Chriss,Big,Primer equipo,confirmado,"Indicado por el staff"
+0,Kyler Edwards,Guard,Primer equipo,confirmado,"Indicado por el staff"
+31,,Big,Primer equipo,deducido-parcial,"Relevo directo de Chriss: 0:00 compartidos en pista con el #32 pese a jugar 15:45 y 15:54. Es un interior nacional del primer equipo: Fu Hao, Whang Ze o Zhang Chenzhifeng"
+9,,,Primer equipo,pendiente,"29:40. Empieza 1C/3C/4C. Se releva con el #7 (x3). Coincide con Chriss el 100% de los minutos de Chriss"
+21,,,Primer equipo,pendiente,"29:10. Empieza 1C/3C/4C. Se releva con el #1 (x3). Solapa 0,92 con el #37"
+37,,,Primer equipo,pendiente,"22:32. Empieza 1C/3C/4C. Se releva con el #7 (x2) y con Edwards (x2)"
+7,,,Primer equipo,pendiente,"21:35. Comodin: cubre al #9 (x3) y al #37 (x2). Solo empieza el 2C"
+1,,,Primer equipo,pendiente,"17:53. Se releva con el #21 (x3) y con el #31 (x2). Solapa 0,14 con Chriss"

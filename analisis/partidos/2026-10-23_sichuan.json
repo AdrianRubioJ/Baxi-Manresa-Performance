@@ -5,63 +5,334 @@
     "rival": "Sichuan",
     "equipo": "Liaoning Leopards",
     "temporada": "2026-27",
-    "resultado": {"nosotros": 104, "ellos": 93},
+    "resultado": {
+      "nosotros": 104,
+      "ellos": 93
+    },
     "duracion_cuarto_s": 600,
     "nota_duracion": "Se asume reglamento FIBA (4x10'). Ningun evento del log supera 9:40 y la suma cuadra en 50:00 por cuarto. Si el partido fue 4x12' (CBA) hay que recalcular: ver salida alternativa."
   },
   "parciales": [
-    {"cuarto": 1, "nosotros": 30, "ellos": 23},
-    {"cuarto": 2, "nosotros": 59, "ellos": 52},
-    {"cuarto": 3, "nosotros": 84, "ellos": 74},
-    {"cuarto": 4, "nosotros": 104, "ellos": 93}
+    {
+      "cuarto": 1,
+      "nosotros": 30,
+      "ellos": 23
+    },
+    {
+      "cuarto": 2,
+      "nosotros": 59,
+      "ellos": 52
+    },
+    {
+      "cuarto": 3,
+      "nosotros": 84,
+      "ellos": 74
+    },
+    {
+      "cuarto": 4,
+      "nosotros": 104,
+      "ellos": 93
+    }
   ],
   "marcadores_intermedios": [
-    {"cuarto": 3, "t": "8:25", "nosotros": 61, "ellos": 61, "nota": "t.out nuestro tras empate"}
+    {
+      "cuarto": 3,
+      "t": "8:25",
+      "nosotros": 61,
+      "ellos": 61,
+      "nota": "t.out nuestro tras empate"
+    }
   ],
   "quintetos_iniciales": {
-    "1": ["2", "37", "9", "21", "32"],
-    "2": ["2", "0", "7", "1", "31"],
-    "3": ["2", "37", "9", "21", "32"],
-    "4": ["2", "37", "9", "1", "21"]
+    "1": [
+      "2",
+      "37",
+      "9",
+      "21",
+      "32"
+    ],
+    "2": [
+      "2",
+      "0",
+      "7",
+      "1",
+      "31"
+    ],
+    "3": [
+      "2",
+      "37",
+      "9",
+      "21",
+      "32"
+    ],
+    "4": [
+      "2",
+      "37",
+      "9",
+      "1",
+      "21"
+    ]
   },
   "eventos": [
-    {"c": 1, "t": "4:35", "subs": [["37", "7"]]},
-    {"c": 1, "t": "3:33", "subs": [["21", "1"], ["2", "0"]]},
-    {"c": 1, "t": "1:18", "subs": [["32", "37"], ["9", "2"]],
-     "correccion": "El log dice '32 OUT / 7 IN', pero 7 ya estaba en pista desde 4:35. Se lee 37 IN: encaja con el quinteto inicial del 2C (solo cambia 37 por 31 en el descanso) y deja 5 en pista."},
-
-    {"c": 2, "t": "9:40", "subs": [["7", "9"]]},
-    {"c": 2, "t": "6:21", "subs": [["1", "21"], ["31", "32"], ["0", "37"]]},
-    {"c": 2, "t": "4:21", "timeout": "visitante"},
-    {"c": 2, "t": "3:09", "subs": [["32", "31"], ["9", "7"], ["37", "0"]],
-     "correccion": "El log dice '9 out / 2 in', pero el 2 llevaba todo el cuarto en pista (el propio log lo anota dos veces: 'Cooper todo el cuarto'). Se lee 7 IN: el 7 y el 9 se relevan mutuamente en el resto del partido (2C 9:40, 4C 6:37)."},
-    {"c": 2, "t": "2:50", "timeout": "nuestro"},
-
-    {"c": 3, "t": "8:25", "timeout": "nuestro", "nota": "nos empatan a 61"},
-    {"c": 3, "t": "6:54", "subs": [["2", "0"], ["37", "7"]]},
-    {"c": 3, "t": "6:00", "subs": [["32", "31"]], "evento": "32 eliminado por 5 faltas"},
-    {"c": 3, "t": "5:00", "subs": [["0", "2"]], "inferido": true,
-     "correccion": "Reentrada no registrada. El log saca al 2 en el 6:54 y vuelve a sacarlo en el 0:35, asi que entre medias volvio a pista. Se situa a las 5:00 porque la nota 'Cooper cansado' aparece entre el 6:00 y el 3:38. Ventana real: 6:54-0:35."},
-    {"c": 3, "t": "3:38", "subs": [["21", "1"]]},
-    {"c": 3, "t": "0:35", "subs": [["2", "37"]]},
-
-    {"c": 4, "t": "7:27", "subs": [["1", "31"]]},
-    {"c": 4, "t": "6:37", "subs": [["2", "0"], ["9", "7"]]},
-    {"c": 4, "t": "4:30", "subs": [["31", "1"]], "evento": "31 esguince de tobillo"},
-    {"c": 4, "t": "2:30", "timeout": "visitante"},
-    {"c": 4, "t": "2:30", "subs": [["0", "2"]], "inferido": true,
-     "correccion": "Reentrada no registrada. El log saca al 2 en el 6:37 y vuelve a sacarlo en el 0:27 (entrando el 0, que tambien tenia que estar fuera). Se situa en el t.out del 2:30. Ventana real: 6:37-0:27."},
-    {"c": 4, "t": "1:04", "subs": [["37", "9"]]},
-    {"c": 4, "t": "0:27", "subs": [["2", "0"]]}
+    {
+      "c": 1,
+      "t": "4:35",
+      "subs": [
+        [
+          "37",
+          "7"
+        ]
+      ]
+    },
+    {
+      "c": 1,
+      "t": "3:33",
+      "subs": [
+        [
+          "21",
+          "1"
+        ],
+        [
+          "2",
+          "0"
+        ]
+      ]
+    },
+    {
+      "c": 1,
+      "t": "1:18",
+      "subs": [
+        [
+          "32",
+          "37"
+        ],
+        [
+          "9",
+          "2"
+        ]
+      ],
+      "correccion": "El log dice '32 OUT / 7 IN', pero 7 ya estaba en pista desde 4:35. Se lee 37 IN: encaja con el quinteto inicial del 2C (solo cambia 37 por 31 en el descanso) y deja 5 en pista."
+    },
+    {
+      "c": 2,
+      "t": "9:40",
+      "subs": [
+        [
+          "7",
+          "9"
+        ]
+      ]
+    },
+    {
+      "c": 2,
+      "t": "6:21",
+      "subs": [
+        [
+          "1",
+          "21"
+        ],
+        [
+          "31",
+          "32"
+        ],
+        [
+          "0",
+          "37"
+        ]
+      ]
+    },
+    {
+      "c": 2,
+      "t": "4:21",
+      "timeout": "visitante"
+    },
+    {
+      "c": 2,
+      "t": "3:09",
+      "subs": [
+        [
+          "32",
+          "31"
+        ],
+        [
+          "9",
+          "7"
+        ],
+        [
+          "37",
+          "0"
+        ]
+      ],
+      "correccion": "El log dice '9 out / 2 in', pero el 2 llevaba todo el cuarto en pista (el propio log lo anota dos veces: 'Cooper todo el cuarto'). Se lee 7 IN: el 7 y el 9 se relevan mutuamente en el resto del partido (2C 9:40, 4C 6:37)."
+    },
+    {
+      "c": 2,
+      "t": "2:50",
+      "timeout": "nuestro"
+    },
+    {
+      "c": 3,
+      "t": "8:25",
+      "timeout": "nuestro",
+      "nota": "nos empatan a 61"
+    },
+    {
+      "c": 3,
+      "t": "6:54",
+      "subs": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "37",
+          "7"
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "t": "6:00",
+      "subs": [
+        [
+          "32",
+          "31"
+        ]
+      ],
+      "evento": "32 eliminado por 5 faltas"
+    },
+    {
+      "c": 3,
+      "t": "5:00",
+      "subs": [
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "inferido": true,
+      "correccion": "Reentrada no registrada. El log saca al 2 en el 6:54 y vuelve a sacarlo en el 0:35, asi que entre medias volvio a pista. Se situa a las 5:00 porque la nota 'Cooper cansado' aparece entre el 6:00 y el 3:38. Ventana real: 6:54-0:35."
+    },
+    {
+      "c": 3,
+      "t": "3:38",
+      "subs": [
+        [
+          "21",
+          "1"
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "t": "0:35",
+      "subs": [
+        [
+          "2",
+          "37"
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "t": "7:27",
+      "subs": [
+        [
+          "1",
+          "31"
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "t": "6:37",
+      "subs": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "9",
+          "7"
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "t": "4:30",
+      "subs": [
+        [
+          "31",
+          "1"
+        ]
+      ],
+      "evento": "31 esguince de tobillo"
+    },
+    {
+      "c": 4,
+      "t": "2:30",
+      "timeout": "visitante"
+    },
+    {
+      "c": 4,
+      "t": "2:30",
+      "subs": [
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "inferido": true,
+      "correccion": "Reentrada no registrada. El log saca al 2 en el 6:37 y vuelve a sacarlo en el 0:27 (entrando el 0, que tambien tenia que estar fuera). Se situa en el t.out del 2:30. Ventana real: 6:37-0:27."
+    },
+    {
+      "c": 4,
+      "t": "1:04",
+      "subs": [
+        [
+          "37",
+          "9"
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "t": "0:27",
+      "subs": [
+        [
+          "2",
+          "0"
+        ]
+      ]
+    }
   ],
   "notas_observador": [
-    {"c": 1, "texto": "Rotaciones muy largas. Cooper cansado."},
-    {"c": 2, "texto": "Cooper todo el cuarto."},
-    {"c": 3, "texto": "Cooper empieza cansado."},
-    {"c": 3, "texto": "Cooper cansado."}
+    {
+      "c": 1,
+      "texto": "Rotaciones muy largas. Cooper cansado."
+    },
+    {
+      "c": 2,
+      "texto": "Cooper todo el cuarto."
+    },
+    {
+      "c": 3,
+      "texto": "Cooper empieza cansado."
+    },
+    {
+      "c": 3,
+      "texto": "Cooper cansado."
+    }
   ],
   "identificacion": {
     "Cooper": "2",
-    "razon": "El log anota 'Cooper todo el cuarto' en el 2C. De los cinco que empiezan ese cuarto (2,0,7,1,31) el unico sin ninguna salida registrada es el 2. Coincide ademas con 'rotaciones muy largas' en el 1C (primer turno de 6:27) y con las dos notas de cansancio del 3C."
+    "razon": "El log anota 'Cooper todo el cuarto' en el 2C. De los cinco que empiezan ese cuarto (2,0,7,1,31) el unico sin ninguna salida registrada es el 2. Coincide ademas con 'rotaciones muy largas' en el 1C (primer turno de 6:27) y con las dos notas de cansancio del 3C.",
+    "confirmado_staff": "#32 Marquees Chriss y #0 Kyler Edwards",
+    "deducido": "#31 es el relevo directo de Chriss: 0:00 compartidos en pista pese a jugar 15:45 y 15:54 respectivamente (si fuesen independientes se esperarian ~6 min juntos). Es por tanto un interior nacional del primer equipo."
+  },
+  "dorsales": {
+    "2": "Sharife Cooper",
+    "32": "Marquees Chriss",
+    "0": "Kyler Edwards"
   }
 }
