@@ -1,13 +1,16 @@
 # Mapa dorsal -> jugador. Enlaza los logs de partido (que solo traen numero)
 # con la base Jugadores de Notion (que solo trae nombre).
-# origen: confirmado = dicho por el staff | deducido = inferido del log | pendiente
-dorsal,jugador,grupo,plantilla,origen,evidencia
-2,Sharife Cooper,Guard,Primer equipo,confirmado,"El log anota 'Cooper todo el cuarto' en el 2C; de los cinco que lo empiezan el #2 es el unico sin salida registrada"
-32,Marquees Chriss,Big,Primer equipo,confirmado,"Indicado por el staff"
-0,Kyler Edwards,Guard,Primer equipo,confirmado,"Indicado por el staff"
-31,Zhang Chenzhifeng,Big,Primer equipo,confirmado,"Indicado por el staff. Coherente con la deduccion: relevo directo de Chriss, 0:00 compartidos en pista pese a jugar 15:45 y 15:54"
-9,,Big?,Primer equipo,deducido-sin-confirmar,"CANDIDATO: Wuchang Ze (ficha de Notion: Whang Ze). La nota del 1C senala a Cooper y a la C como cansados por rotaciones largas, y el #9 hizo el turno mas largo de ese cuarto (8:42). Ademas coincide con Chriss el 100% de los minutos de Chriss, lo que encaja con dos interiores juntos. 29:40. Se releva con el #7 (x3)"
-21,,,Primer equipo,pendiente,"29:10. Empieza 1C/3C/4C. Se releva con el #1 (x3). Solapa 0,92 con el #37"
-37,,,Primer equipo,pendiente,"22:32. Empieza 1C/3C/4C. Se releva con el #7 (x2) y con Edwards (x2)"
-7,,,Primer equipo,pendiente,"21:35. Comodin: cubre al #9 (x3) y al #37 (x2). Solo empieza el 2C"
-1,,,Primer equipo,pendiente,"17:53. Se releva con el #21 (x3) y con el #31 (x2). Solapa 0,14 con Chriss"
+# origen: confirmado = dicho por el staff | deducido = inferido del log
+# ficha_notion: nombre EXACTO de la ficha, o vacio si no existe/no resuelve
+dorsal,jugador,ficha_notion,grupo,plantilla,origen,nota
+0,Kyler Edwards,Kyler Edwards,Guard,Primer equipo,confirmado,"Fichaje: sin carga de pretemporada"
+1,Fu Hao,Fu Hao,Big,Primer equipo,confirmado,
+2,Sharife Cooper,Sharife Cooper,Guard,Primer equipo,confirmado,"Fichaje: sin carga de pretemporada. Tambien deducible del log"
+7,Duan,,,,confirmado,"NO EXISTE ficha en la base Jugadores: hay que crearla"
+9,Jiang,,,Primer equipo,confirmado,"No coincide exactamente con ninguna ficha. Candidata: Jian Gyuxing (Wing). Por confirmar"
+21,Whang Ze,Whang Ze,Big,Primer equipo,confirmado,"El staff lo escribe 'Wuchang Ze'. Es la 'C' de la nota del 1C: salio del campo en el mismo cambio que Cooper (3:33) tras 6:27 los dos"
+31,Zhang Chenzhifeng,Zhang Chenzhifeng,Big,Primer equipo,confirmado,"Estado 'Carga modificada'. Esguince de tobillo en 4C 4:30"
+32,Marquees Chriss,Marquees Chriss,Big,Primer equipo,confirmado,"Fichaje: sin carga de pretemporada. Eliminado por faltas en 3C 6:00"
+37,Li Huyi,Li Huyi,Guard,Primer equipo,confirmado,
+# Escritos en el campo Dorsal de Notion el 2026-10-25: 0, 1, 2, 21, 31, 32, 37.
+# Pendientes: #7 Duan (no existe ficha) y #9 Jiang (el nombre no casa con ninguna).

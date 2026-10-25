@@ -127,7 +127,7 @@ def analizar(cfg, cuarto_s, rpe):
         filas.append({
             "jugador": j,
             "nombre": cfg.get("dorsales", {}).get(j),
-            "etiqueta": f"#{j} {cfg['dorsales'][j].split()[-1]}" if j in cfg.get("dorsales", {}) else f"#{j}",
+            "etiqueta": f"#{j} {cfg['etiquetas'][j]}" if j in cfg.get("etiquetas", {}) else f"#{j}",
             "segundos": tot,
             "min": tot / 60,
             "pct_partido": 100 * tot / total_s,
